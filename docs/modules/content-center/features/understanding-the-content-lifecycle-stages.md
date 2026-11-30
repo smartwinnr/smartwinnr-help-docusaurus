@@ -9,7 +9,7 @@ last_update:
   author: Manaswini V
 customProps:
   roles: [editor, admin, orgadmin, lamadmin, superadmin]
-tags: [content-center, lifecycle-stages]
+tags: ["content-center", "lifecycle-stages", "draft", "review", "publish"]
 draft: false
 ---
 
@@ -29,19 +29,35 @@ Use this article when you want to understand how content moves through review an
 ## Before you start
 
 - The content lifecycle must be turned on for your organization.
-### **Enable Content Versioning**
 1. Navigate to **Admin → Company Settings → Organization Configuration**.
+
 ![Navigate to Company Settings and click Organization Configuration.](/img/helpscout/authored/understanding-the-content-lifecycle-stages-mx337w2r.png)
+
 2. Open **List of Configurations for the Organisation**.
+
 ![open List of Configurations for the Organisation](/img/helpscout/authored/understanding-the-content-lifecycle-stages-mx338aba.png)
+
 3. Search for **contentversioningenabled** and click **Edit**.
+
 ![Search for contentversioningenabled in the configuration list](/img/helpscout/authored/understanding-the-content-lifecycle-stages-mx338laf.png)
+
 4. Enable the configuration value and click **Save**.
-![Enable the configuration and click Save.](/img/helpscout/authored/understanding-the-content-lifecycle-stages-mx33912k.png)
-5. Once the configuration is saved successfully, a confirmation pop-up appears in the top-right corner of the page.
+
+![Enable the configuration and click Save](/img/helpscout/authored/understanding-the-content-lifecycle-stages-mx33912k.png)
+
+5. After you save, a confirmation pop-up appears in the top-right corner of the page.
+
 ![Once you click Save, a confirmation pop-up appears in the top-right corner.](/img/helpscout/authored/understanding-the-content-lifecycle-stages-mx339d57.png)
+
 - Email notifications must be enabled.
+
+Navigate to **List of Configurations for the Organization → Notifications**, search for **isEmailEnabled**, enable it, and click **Save**.
+
+![Enable the configuration and click Save](/img/helpscout/authored/understanding-the-content-lifecycle-stages-mx34eot0.png)
+
 - The item must be in a folder the reviewer can access.
+
+Before proceeding, refer to [How to Create a Content Item](https://help.smartwinnr.com/modules/content-center/create-and-manage/how-to-create-a-content-item/?utm_source=chatgpt.com) to learn how to create a content item.
 
 ## 1. Start in Draft
 
@@ -60,21 +76,23 @@ When you create a content item, it starts in **Draft**. Use this stage to prepar
 
 4. Select a **reviewer**.
 
-The reviewer dropdown only shows users who can access and edit the item's folder.
+   The reviewer dropdown only shows users who can access and edit the item's folder.
 
 5. Make sure the item is in a folder that the reviewer can access.
-
-The reviewer receives an email titled **Content Submitted for Your Review** right away after the review request is saved. The email contains the item name, version, submitter's note, and **Review now** button.
 
 6. Set **Remind the Reviewer**, add the required **Note for Reviewer**, and click **Submit for Review**.
 
 ![kindly fill the details and click on submit for review](/img/helpscout/authored/understanding-the-content-lifecycle-stages-mufb52q1.png)
+
+7. The reviewer receives an email titled **Content Submitted for Your Review** right away after the review request is saved. The email contains the item name, version, submitter's note, and **Review now** button.
 
 ### Status History
 
 The **Status History** section records each change to the content item, including **Change**, **Changed By**, **Changed On**, and **Comment**.
 
 The **content creator or editor** prepares the content and submits it for review.
+
+![check the status history](/img/helpscout/authored/understanding-the-content-lifecycle-stages-mx36p36e.png)
 
 ### Archive Rules
 
@@ -86,6 +104,8 @@ You can set **Archive Rules** to automatically archive published content based o
 - Set a **reminder** before the content is archived
 - Enable **Hold off while it is still in use** to prevent archival while the content is being referenced.
 
+For more details, refer to [How to Set Auto-Archival Rules for a Content Item](https://help.smartwinnr.com/modules/content-center/create-and-manage/how-to-set-auto-archival-rules-for-a-content-item?utm_source=chatgpt.com).
+
 Draft → Submit for Review
 
 ## 2. Review the content
@@ -94,9 +114,26 @@ After submission, the content moves to **In Review**. The selected reviewer chec
 
 The reviewer can open the content item using the **Review now** button in the email.
 
-The reviewer can track assigned items in the **My Reviews** tab.
+- The reviewer can track assigned items in the **My Reviews** tab.
 
-Reviewer:
+1. Navigate to **Content Center**, click the **three-dot menu**, and select **My content**.
+
+![On the Content Center page, click the hamburger menu on the right-hand side and select My content.](/img/helpscout/authored/understanding-the-content-lifecycle-stages-mx35s2re.png)
+
+2. On the **Your Content** page, click the **My Review** tab to view items assigned to you.
+
+3. Under **Waiting for your review**, click the content item you want to review.
+
+![Click the My Review tab to view and track the items assigned to you for review.](/img/helpscout/authored/understanding-the-content-lifecycle-stages-mx35spap.png)
+
+4. Review the content and click **Approve** if it is ready, or **Reject** if changes are required.
+
+![Review the content and click Approve or Reject, as appropriate.](/img/helpscout/authored/understanding-the-content-lifecycle-stages-mx365he0.png)
+
+You can also review the submitted content from the **Lifecycle Actions** section.
+
+The assigned reviewer can click **Approve** or **Request Changes**, depending on the review outcome.
+
 The page shows **Approve** and **Request Changes** for the reviewer.
 
 ![reviewer reviews the draft](/img/helpscout/authored/understanding-the-content-lifecycle-stages-mufbblnb.png)
@@ -174,3 +211,7 @@ Enter the required **Comment** explaining why the content is being republished, 
 ![lindly click on republish to make the content available for use again.](/img/helpscout/authored/understanding-the-content-lifecycle-stages-mufej9r9.png)
 
 **Note:** Each lifecycle stage has specific actions and responsibilities. Follow the appropriate stage and action to ensure the content moves through the lifecycle correctly.
+
+:::warning
+If the reviewer list is empty, make sure the item is in a folder they can access.
+:::
