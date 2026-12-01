@@ -15,6 +15,12 @@ jobs:
   build:
     runs-on: ubuntu-latest
     timeout-minutes: 20
+    env:
+      # onnxruntime-node (via @chroma-core/default-embed) downloads its CUDA
+      # build on Linux x64 during install, and that release asset now returns
+      # 404. The CPU binaries ship inside the npm package, so skip the CUDA
+      # download. Railway's Dockerfile already installs with --ignore-scripts.
+      ONNXRUNTIME_NODE_INSTALL_CUDA: skip
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-node@v4
