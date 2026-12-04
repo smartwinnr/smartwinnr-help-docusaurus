@@ -7,8 +7,8 @@ description: >-
 slug: how-can-a-user-view-feedback-after-submitting-an-ai-coaching
 sidebar_position: 332
 last_update:
-  date: 2026-01-22T00:00:00.000Z
-  author: HelpScout Migration
+  date: 2026-12-04
+  author: Anagha Isal
 source:
   helpscout_id: 69720db5015ae02ac0021a31
   helpscout_url: 'https://help.smartwinnr.com/article/332-how-can-a-user-check-the-ai-feedback'
@@ -107,7 +107,7 @@ Use the video to observe your:
 * **Body language**: Does your posture and facial expression convey professionalism?
 * **Tone**: Is your voice engaging and appropriate for the conversation?
 
-![](/img/helpscout/managers-and-team-members/how-can-a-user-view-feedback-after-submitting-an-ai-coaching-2.png)
+![COaching analytics page](/img/helpscout/managers-and-team-members/how-can-a-user-view-feedback-after-submitting-an-ai-coaching-2.png)
 
 ### D. Scores Tab
 
@@ -138,7 +138,7 @@ The **Evaluation Criteria** tab provides detailed analysis of how you performed 
   * Detailed written feedback explaining what you did well and how to improve
   * Specific suggestions for stronger performance
 
-![](/img/helpscout/managers-and-team-members/how-can-a-user-view-feedback-after-submitting-an-ai-coaching-4.png)
+![Evaluation Criteria tab ](/img/helpscout/managers-and-team-members/how-can-a-user-view-feedback-after-submitting-an-ai-coaching-4.png)
 
 * **Compliance**: Flags any compliance issues under sections like:
   * **Avoid These**: Statements you made that violate compliance guidelines, with explanations of why they're problematic
@@ -184,3 +184,16 @@ Manager feedback appears alongside AI feedback, giving you a complete picture of
 **Use feedback before retaking**: Always review your detailed feedback before making another attempt. Understanding what to improve dramatically increases your chances of scoring higher next time.
 
 **Watch for compliance issues**: If the Evaluation Criteria tab shows compliance or factual correctness feedback, address these issues carefully in your next attempt. Accuracy and compliance are critical in customer-facing conversations.
+
+
+## Things to know
+
+:::warning
+
+Your AI score is generated automatically after you submit your AI video or role-play and is usually available within a few moments.
+
+If Soft Skills Evaluation is enabled for the scenario, generating feedback may take approximately 10–12 minutes. The processing time may also vary depending on system load and scenario complexity.
+
+If your score and feedback have not been generated even after 1–2 hours, please contact the SmartWinnr Support team so they can investigate further.
+
+When raising a support request, please share the scenario name to help the team analyse the issue.
