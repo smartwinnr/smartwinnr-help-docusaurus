@@ -5,8 +5,8 @@ description: "Access detailed insights into coaching assignments and performance
 slug: viewing-coaching-analytics
 sidebar_position: 10
 last_update:
-  date: 2026-08-14
-  author: Sandeep Bhuthagaddala
+  date: 2026-12-04
+  author: Manaswini V
 customProps:
   roles: [editor, admin, orgadmin, lamadmin, superadmin]
   privilege: aiCoaching
@@ -14,7 +14,7 @@ draft: false
 tags: ["ai-coaching"]
 ---
 
-> **At a glance** - The Coaching Analytics page provides insights into coaching assignments, helping you monitor progress and performance.
+> **At a glance** - The Coaching Analytics page provides insights into coaching assignments, helping you monitor progress/completions and performance.
 
 The Coaching Analytics page in the Editor Portal offers detailed insights into coaching assignments across your organization. You can monitor learner participation, coaching completion, AI evaluation scores, coach reviews, and competency-based performance through interactive dashboards and reports.
 
@@ -38,7 +38,7 @@ Go to **Coaching → Video Coaching → View Coaching** in the menu.
 
 ### 3. Locate the coaching scenario
 
-Find the specific coaching scenario you want to analyze.
+Find and track the specific coaching scenario you want to analyze.
 
 ### 4. Open the Coaching Analytics dashboard
 
