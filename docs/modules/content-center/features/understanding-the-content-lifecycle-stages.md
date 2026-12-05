@@ -5,7 +5,7 @@ description: "Learn how content moves from Draft to Archived and what actions ar
 slug: understanding-the-content-lifecycle-stages
 sidebar_position: 999
 last_update:
-  date: 2026-11-30
+  date: 2026-12-05
   author: Manaswini V
 customProps:
   roles: [editor, admin, orgadmin, lamadmin, superadmin]
@@ -26,9 +26,9 @@ Use this article when you want to understand how content moves through review an
 - Understand which actions are available next.
 - Track content from creation through archival.
 
-## Before you start
-
-- The content lifecycle must be turned on for your organization.
+# Before you start
+- The item must be in a folder the reviewer can access.
+-  The content lifecycle must be turned on for your organization.
 1. Navigate to **Admin → Company Settings → Organization Configuration**.
 
 ![Navigate to Company Settings and click Organization Configuration.](/img/helpscout/authored/understanding-the-content-lifecycle-stages-mx337w2r.png)
@@ -48,14 +48,12 @@ Use this article when you want to understand how content moves through review an
 5. After you save, a confirmation pop-up appears in the top-right corner of the page.
 
 ![Once you click Save, a confirmation pop-up appears in the top-right corner.](/img/helpscout/authored/understanding-the-content-lifecycle-stages-mx339d57.png)
-
 - Email notifications must be enabled.
 
 Navigate to **List of Configurations for the Organization → Notifications**, search for **isEmailEnabled**, enable it, and click **Save**.
 
+The reviewer receives an email notification when this option is enabled.
 ![Enable the configuration and click Save](/img/helpscout/authored/understanding-the-content-lifecycle-stages-mx34eot0.png)
-
-- The item must be in a folder the reviewer can access.
 
 Before proceeding, refer to [How to Create a Content Item](https://help.smartwinnr.com/modules/content-center/create-and-manage/how-to-create-a-content-item/?utm_source=chatgpt.com) to learn how to create a content item.
 
