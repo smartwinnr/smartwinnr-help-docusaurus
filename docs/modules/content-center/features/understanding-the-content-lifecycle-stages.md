@@ -82,8 +82,10 @@ When you create a content item, it starts in **Draft**. Use this stage to prepar
 
 ![kindly fill the details and click on submit for review](/img/helpscout/authored/understanding-the-content-lifecycle-stages-mufb52q1.png)
 
-7. The reviewer receives an email titled **Content Submitted for Your Review** right away after the review request is saved. The email contains the item name, version, submitter's note, and **Review now** button.
+7. No, you're right! The screenshot does not show the email subject/title. It only shows the email body.
 
+The reviewer receives an email notification as soon as the review request is saved. The email includes the content name, version, submitter's name, submission date, submitter's note, and a **Review now** button to open the content for review.
+![Email notification sent to the reviewer when a content item is submitted for review](/img/helpscout/authored/understanding-the-content-lifecycle-stages-mxa1exkb.png)
 ### Status History
 
 The **Status History** section records each change to the content item, including **Change**, **Changed By**, **Changed On**, and **Comment**.
