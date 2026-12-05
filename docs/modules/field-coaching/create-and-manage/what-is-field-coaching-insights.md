@@ -5,14 +5,16 @@ description: "View field coaching insights, filter the data, and review competen
 slug: what-is-field-coaching-insights
 sidebar_position: 70
 last_update:
-  date: 2026-09-29
-  author: Sruthi Suresh
+  date: 2026-12-02
+  author: release-pipeline@smartwinnr.com
 customProps:
   owner: jazz.k@smartwinnr.com
   roles: [editor, admin, orgadmin, lamadmin, superadmin]
 tags: ["reports"]
-draft: false
+draft: true
 ---
+{/* release-draft: tag=v3.60.92 issue=10062 url=https://git.mobillionlabs.com/quizprompt/newquiz/-/issues/10062 rev=eeea1f9fdbcc */}
+{/* release-update: issue=10062 summary="Adds a note that the coaching form list is filtered by business unit in the dashboard filter popup." */}
 
 > **At a glance** - Coaching Insights helps you review field coaching data in one place. Use filters to narrow the results, then explore competency history, identify gaps, and review coaching performance charts.
 
@@ -67,4 +69,8 @@ The charts reflect the filters you select. Change the filters to focus on a diff
 
 :::note
 You can use the chart details to compare coaching activity across topics and competency groups.
+:::
+
+:::note
+When you select a **Business Unit** in the filter popup, the **Coaching Name** list narrows to coaching forms with sessions in that business unit. If you do not select a **Business Unit**, the list shows all coaching forms.
 :::
