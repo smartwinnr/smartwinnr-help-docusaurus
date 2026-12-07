@@ -5,7 +5,7 @@ description: "Create banner images in Gamification and Engagement by choosing a 
 slug: how-to-create-banner-images
 sidebar_position: 10
 last_update:
-  date: 2026-11-23
+  date: 2026-12-07
   author: Sandeep Bhuthagaddala
 customProps:
   owner: jazz.k@smartwinnr.com
@@ -37,6 +37,8 @@ Select **Add banner** in the top-right corner as shown below.
 
 ### 3. Choose the banner details
 Select the **division** and **Banner type**.
+
+
 
 ### 4. Upload an image slide
 If you choose **Image slide**, select an image with a 16:9 ratio. Make sure the file size is within 2 MB.
