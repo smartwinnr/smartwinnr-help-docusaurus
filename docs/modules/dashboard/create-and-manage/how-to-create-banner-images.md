@@ -37,7 +37,7 @@ Select **Add banner** in the top-right corner as shown below.
 
 ### 3. Choose the banner details
 Select the **division** and **Banner type**.
-
+![selecting image](/img/helpscout/authored/how-to-create-banner-images-mxd5td4h.png)
 
 
 ### 4. Upload an image slide
