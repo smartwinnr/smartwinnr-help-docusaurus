@@ -5,7 +5,7 @@ description: "Review module dashboards to track participation, performance, coac
 slug: understanding-dashboards-and-reports
 sidebar_position: 265
 last_update:
-  date: 2026-10-16
+  date: 2026-12-07
   author: Manaswini V
 customProps:
   owner: jazz.k@smartwinnr.com
@@ -93,6 +93,8 @@ Use **Participation Insights** to review learner participation, SmartPath comple
 
 The **Learner Progress** section shows learner name, SmartPath, status, progress, score, time spent, and last activity. It also provides filtering and reporting options.
 
+For more information, refer to the following article:
+- [Understanding Participation Insights on the SmartPath Dashboard](https://help.smartwinnr.com/modules/smartpath/reports-and-analytics/understanding-the-participation-insights-tab-on-the-smartpath-dashboard/?utm_source=chatgpt.com)
 # 3.Content Centre Dashboard
 
 Use the Content Centre Dashboard to review content availability, usage, effectiveness, references, and lifecycle status. It includes four tabs: **Overview**, **Effectiveness**, **All Content**, and **Lifecycle**.

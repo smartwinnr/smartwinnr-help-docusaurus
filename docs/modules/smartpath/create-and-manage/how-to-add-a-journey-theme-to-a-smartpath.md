@@ -5,7 +5,7 @@ description: "Create, customize, and reuse SmartPath Journey Themes across Smart
 slug: how-to-add-a-journey-theme-to-a-smartpath
 sidebar_position: 394
 last_update:
-  date: 2026-11-20
+  date: 2026-12-07
   author: Manaswini V
 customProps:
   owner: jazz.k@smartwinnr.com
@@ -27,7 +27,7 @@ Use Journey Themes when you want to:
 
 Before accessing the Journey Themes library, ensure that the **SmartPath journey view** setting is enabled for your organization.
 
-Please check the following to enable the toggle button. [How to Enable SmartPath journey view for an organization](https://help.smartwinnr.com/admin/authoring/edit?path=docs%2Fmodules%2Fsmartpath%2Fsettings-and-permissions%2Fhow-to-turn-the-journey-view-on-for-an-organization.md\&utm_source=chatgpt.com)
+Please check the following to enable the toggle button. [How to Enable SmartPath Journey View for an Organization](https://help.smartwinnr.com/modules/smartpath/settings-and-permissions/how-to-turn-the-journey-view-on-for-an-organization/?utm_source=chatgpt.com)
 
 1. Sign in to the Editor Portal.
 2. Navigate to **Learning and Knowledge → SmartPath → View All SmartPaths**.
