@@ -45,7 +45,7 @@ Scroll to **Extras and integrations**. Under **Integrations**, make sure **Integ
 ### 3. Turn on enrollment through the link
 Under **Self Registration**, select **Allow Enrollment Through the Coaching Link**. The coach assignment options appear below it.
 
-![Self Registration group with the setting turned on](/img/helpscout/authored/authored-mxej4m4k.png)
+![Self Registration group with the setting turned on](/img/helpscout/authored/authored-mxej4g7e.png)
 
 ### 4. Choose how coaches are assigned
 Under **Assign Registration Coaches**, choose who coaches each learner who enrolls:
@@ -78,7 +78,7 @@ Click **Save**.
 2. Next to **Allow Enrollment Through the Coaching Link**, click the **Copy Coaching Link** icon.
 3. Paste the link into the coaching activity in your LMS.
 
-![View page with the setting and the Copy Coaching Link icon](/img/helpscout/authored/authored-mxej4g7e.png)
+![View page with the setting and the Copy Coaching Link icon](/img/helpscout/authored/authored-mxej4m4k.png)
 
 Learners who open the link from the LMS are enrolled automatically and can start the coaching.
 
