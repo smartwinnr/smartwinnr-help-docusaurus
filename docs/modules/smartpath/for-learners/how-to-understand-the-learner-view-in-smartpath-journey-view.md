@@ -10,7 +10,7 @@ last_update:
 customProps:
   owner: jazz.k@smartwinnr.com
   roles: [user, manager, editor, admin, orgadmin, lamadmin, superadmin]
-tags: ["smartpath"]
+tags: ["smartpath", "learner-view", "journey-view", "progress", "visual-journey-map"]
 draft: false
 ---
 
