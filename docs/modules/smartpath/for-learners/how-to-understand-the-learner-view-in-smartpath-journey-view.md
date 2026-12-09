@@ -5,7 +5,7 @@ description: "See your SmartPath progress in a visual journey map, and use the p
 slug: how-to-understand-the-learner-view-in-smartpath-journey-view
 sidebar_position: 305
 last_update:
-  date: 2026-11-25
+  date: 2026-12-09
   author: Manaswini V
 customProps:
   owner: jazz.k@smartwinnr.com
@@ -63,11 +63,15 @@ Readiness metrics can show one of several views, depending on how the SmartPath 
 ### 5. Use the What's next card
 The What's next card shows the next activity you need to complete. It also shows a short reason to continue, based on the configured What's next rules.
 
-Tap **Proceed** to open the next activity directly. When you complete the SmartPath and earn a certificate, the card shows an option to view the certificate instead of **Proceed**.
+Tap **Proceed** to open the next activity directly.
 ![Shows your next activity and lets you open it using Proceed.](/img/helpscout/authored/how-to-understand-the-learner-view-in-smartpath-journey-view-mwvsxxhz.png)
+When you complete the SmartPath and earn a certificate, the card shows an option to view the certificate instead of **Proceed**.
+![view certificate button](/img/helpscout/authored/how-to-understand-the-learner-view-in-smartpath-journey-view-mxfzyto4.png)
 ### 6. Switch to Details
 The **Details** tab shows the familiar SmartPath module list. It also includes the progress card and the What's next card, so you can track progress while using the standard list view.
 ![Details tab](/img/helpscout/authored/how-to-understand-the-learner-view-in-smartpath-journey-view-mwvt3o8o.png)
+Once you complete the SmartPath and earn a certificate, the progress card displays a **View Certificate** option instead of **Proceed**.
+![click on view certificate](/img/helpscout/authored/how-to-understand-the-learner-view-in-smartpath-journey-view-mxg04ph5.png)
 ### 7. Choose a layout
 The look of **My Journey** depends on the selected theme and layout.
 
