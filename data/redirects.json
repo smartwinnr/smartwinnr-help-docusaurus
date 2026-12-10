@@ -283,7 +283,7 @@
     },
     {
       "from": "/administration/quiz-module/how-to-create-a-hotspot-question",
-      "to": "/modules/quiz/features/how-to-create-a-hotspot-question"
+      "to": "/modules/quiz/create-and-manage/how-to-create-a-hotspot-question"
     },
     {
       "from": "/administration/quiz-module/how-to-create-a-manual-quiz",
@@ -1331,7 +1331,7 @@
     },
     {
       "from": "/modules/quiz/how-to-create-a-hotspot-question",
-      "to": "/modules/quiz/features/how-to-create-a-hotspot-question"
+      "to": "/modules/quiz/create-and-manage/how-to-create-a-hotspot-question"
     },
     {
       "from": "/modules/quiz/how-to-create-a-manual-quiz",
@@ -2080,6 +2080,10 @@
     {
       "from": "/modules/field-coaching/create-and-manage/what-is-the-field-coaching-dashboard",
       "to": "/modules/field-coaching/reports-and-analytics/what-is-the-field-coaching-dashboard"
+    },
+    {
+      "from": "/modules/quiz/features/how-to-create-a-hotspot-question",
+      "to": "/modules/quiz/create-and-manage/how-to-create-a-hotspot-question"
     }
   ]
 }

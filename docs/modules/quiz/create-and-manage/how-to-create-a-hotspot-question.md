@@ -14,7 +14,6 @@ source:
   helpscout_url: 'https://help.smartwinnr.com/article/42-how-to-create-a-hotspot-question'
 customProps:
   roles: [editor, admin, orgadmin, lamadmin, superadmin]
-  privilege: quiz
 tags:
   - quiz
 draft: false
