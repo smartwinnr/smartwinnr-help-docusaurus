@@ -2076,6 +2076,10 @@
     {
       "from": "/modules/field-coaching/create-and-manage/download-field-coaching-completion-report",
       "to": "/modules/field-coaching/reports-and-analytics/download-field-coaching-completion-report"
+    },
+    {
+      "from": "/modules/field-coaching/create-and-manage/what-is-the-field-coaching-dashboard",
+      "to": "/modules/field-coaching/reports-and-analytics/what-is-the-field-coaching-dashboard"
     }
   ]
 }
