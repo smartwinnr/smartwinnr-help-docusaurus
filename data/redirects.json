@@ -2072,6 +2072,10 @@
     {
       "from": "/modules/authoringtools/settings-and-permissions/what-is-view-coaching-for-roleplay-inventory",
       "to": "/modules/ai-coaching/settings-and-permissions/what-is-view-coaching-for-roleplay-inventory"
+    },
+    {
+      "from": "/modules/field-coaching/create-and-manage/download-field-coaching-completion-report",
+      "to": "/modules/field-coaching/reports-and-analytics/download-field-coaching-completion-report"
     }
   ]
 }
