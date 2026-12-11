@@ -711,7 +711,7 @@
     },
     {
       "from": "/administration/kpi-gamification/detailed-explanation-of-reports",
-      "to": "/modules/kpi-gamification/features/detailed-explanation-of-reports"
+      "to": "/modules/kpi-gamification/reports-and-analytics/detailed-explanation-of-reports"
     },
     {
       "from": "/administration/kpi-gamification/how-to-add-a-challenge-to-the-competition",
@@ -823,7 +823,7 @@
     },
     {
       "from": "/administration/kpi-gamification/what-are-kpi-reports",
-      "to": "/modules/kpi-gamification/features/what-are-kpi-reports"
+      "to": "/modules/kpi-gamification/reports-and-analytics/what-are-kpi-reports"
     },
     {
       "from": "/administration/kpi-gamification/what-are-scorecards",
@@ -1123,7 +1123,7 @@
     },
     {
       "from": "/modules/kpi-gamification/detailed-explanation-of-reports",
-      "to": "/modules/kpi-gamification/features/detailed-explanation-of-reports"
+      "to": "/modules/kpi-gamification/reports-and-analytics/detailed-explanation-of-reports"
     },
     {
       "from": "/modules/kpi-gamification/how-to-add-a-challenge-to-the-competition",
@@ -1231,7 +1231,7 @@
     },
     {
       "from": "/modules/kpi-gamification/what-are-kpi-reports",
-      "to": "/modules/kpi-gamification/features/what-are-kpi-reports"
+      "to": "/modules/kpi-gamification/reports-and-analytics/what-are-kpi-reports"
     },
     {
       "from": "/modules/kpi-gamification/what-are-scorecards",
@@ -2084,6 +2084,18 @@
     {
       "from": "/modules/quiz/features/how-to-create-a-hotspot-question",
       "to": "/modules/quiz/create-and-manage/how-to-create-a-hotspot-question"
+    },
+    {
+      "from": "/modules/knowledge-hub/for-learners/provide-khub-access",
+      "to": "/modules/knowledge-hub/settings-and-permissions/provide-khub-access"
+    },
+    {
+      "from": "/modules/kpi-gamification/features/what-are-kpi-reports",
+      "to": "/modules/kpi-gamification/reports-and-analytics/what-are-kpi-reports"
+    },
+    {
+      "from": "/modules/kpi-gamification/features/detailed-explanation-of-reports",
+      "to": "/modules/kpi-gamification/reports-and-analytics/detailed-explanation-of-reports"
     }
   ]
 }

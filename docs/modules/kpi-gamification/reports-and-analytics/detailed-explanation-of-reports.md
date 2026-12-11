@@ -14,7 +14,6 @@ source:
   helpscout_url: 'https://help.smartwinnr.com/article/183-detailed-explanation-of-reports'
 customProps:
   roles: [editor, admin, orgadmin, lamadmin, superadmin]
-  privilege: kpi
 tags:
   - kpi
   - gamification
