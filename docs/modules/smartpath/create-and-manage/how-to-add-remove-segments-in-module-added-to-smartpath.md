@@ -1,11 +1,11 @@
 ---
 id: 696c7d311e938328836da344
 title: How to Add/Remove segments in Module added to SmartPath?
-description: You can add or remove any segments from module as per the requirement.
+description: Change the segments of a module, then update every SmartPath that uses it from the module page.
 slug: how-to-add-remove-segments-in-module-added-to-smartpath
 sidebar_position: 297
 last_update:
-  date: 2026-07-18
+  date: 2026-12-11
   author: Charan
 source:
   helpscout_id: 696c7d311e938328836da344
@@ -19,51 +19,84 @@ tags:
   - admin
 ---
 
-> **At a glance** - Use the SmartPath Sync feature to add or remove segments from modules in SmartPath, ensuring learners always see the most current version.
+> **At a glance** - Change a module's segments, then update the SmartPaths that use it from the module page.
 
-You can add or remove any segments from a module as per the requirement. The SmartPath Sync feature allows you to sync changes made in the module to the SmartPath. This ensures that changes made to a module—such as adding or deleting segments—are reflected in the SmartPath where that module is used. This keeps learning paths consistent and up-to-date without manual intervention.
+You can add, remove, or reorder the segments of a module at any time. Each SmartPath keeps the version of the module it was built with. Your changes reach a SmartPath only when you update it. You can update every SmartPath that uses the module from the module page. You can also update a single SmartPath from its own page.
 
 ## When to use this
 
-Use this feature when you need to update segments in a module that is already part of a SmartPath. This is particularly useful in the following scenarios:
+Use this when a module is already part of a SmartPath. Learners who are still taking the SmartPath then get your changes. For example:
 
-- You want to ensure that learners see the latest content in their learning paths.
-- You need to add new segments to enhance the learning experience.
-- You want to remove outdated segments to keep the content relevant.
+- You added new segments to improve the module.
+- You removed outdated segments.
+- You reordered the segments.
 
-## Steps
+Updating is optional. A SmartPath that you do not update keeps working with its current version of the module.
 
-### 1. Access the SmartPaths
+## How to change a module and update its SmartPaths
 
-Go to **EDITOR > LEARNING AND KNOWLEDGE > SmartPaths > View All Modules**. This will display the list of all modules that have been created within your business unit.
+### 1. Open the module
 
-### 2. Select the Module
+Go to **EDITOR > LEARNING AND KNOWLEDGE > SmartPaths > View All Modules**. Select the module you want to change.
 
-Select the module that you would like to update.
+### 2. Make your changes
 
-### 3. Edit the Module
+Click **Edit module** at the top right corner, then add, remove, or reorder segments.
 
-Click on the **Edit module** option at the top right corner to edit the module.
+![The Edit module option at the top right corner of the module page](/img/helpscout/editors/how-to-add-remove-segments-in-module-added-to-smartpath-1.png)
 
-![Click on the Edit module option at the top right corner to edit the module.](/img/helpscout/editors/how-to-add-remove-segments-in-module-added-to-smartpath-1.png)
+### 3. See which SmartPaths use the module
 
-### 4. Make Required Changes
+The **Used in SmartPaths.** panel at the top of the module page lists the SmartPaths that use the module. Click **Show** to see each one.
 
-Make the required changes in the module, such as adding a new segment or deleting an existing segment.
+- **Earlier version** means the SmartPath does not have your latest changes yet. **Differences** tells you what an update would change, for example "1 segment removed."
+- **Latest version** means the SmartPath is already up to date.
+- **Cannot be updated** shows the reason, for example that the SmartPath is archived.
 
-### 5. Open the SmartPath
+![The Used in SmartPaths panel with three SmartPaths on an earlier version of the module](/img/helpscout/authored/how-to-add-remove-segments-in-module-added-to-smartpath-panel-earlier-version.png)
 
-Once the module is updated with the required changes, go to the SmartPath where you would like to sync the changes made in the module.
+### 4. Update one SmartPath or all of them
 
-### 6. Confirm Sync
+Click **Update** next to a SmartPath, or click **Update all** to update every SmartPath you can update.
 
-Open the SmartPath, and it will show you a message confirming the SmartPath Sync.
+### 5. Review and confirm
 
-![Open the SmartPath, and it will show you the following message, confirming for the SmartPath Sync.](/img/helpscout/editors/how-to-add-remove-segments-in-module-added-to-smartpath-2.png)
+A confirmation shows the SmartPaths you chose and what will change:
 
-### 7. Sync Changes
+- **What happens** describes the effect on learners. For example, learners who started a removed segment lose their progress on it.
+- **What stays the same** lists what the update leaves alone, such as learners who already finished the SmartPath.
+- **Not included** lists any SmartPath that will not be updated, with the reason.
 
-Click on **Yes** to confirm the sync and reflect the changes made in the module.
+Click **Update these SmartPaths** (or **Update this SmartPath**) to confirm, or **Cancel** to change nothing.
+
+![The confirmation for updating several SmartPaths](/img/helpscout/authored/how-to-add-remove-segments-in-module-added-to-smartpath-confirm-update.png)
+
+> **Note**: An update cannot be undone.
+
+### 6. Check the result
+
+The update runs in the background, so you can leave the page and come back. When it finishes, you see **Update finished** and each SmartPath shows **Latest version**. If a SmartPath could not be updated, its row shows the reason.
+
+![Every SmartPath now has the latest version of the module](/img/helpscout/authored/how-to-add-remove-segments-in-module-added-to-smartpath-panel-latest-version.png)
+
+## How to update a single SmartPath from its own page
+
+You can also update one SmartPath without opening the module. Open the SmartPath and click **Update from modules**. This button appears when one of the SmartPath's modules has changed. Review the confirmation and click **Update SmartPath**.
+
+![The Update from modules button on a SmartPath page](/img/helpscout/authored/how-to-add-remove-segments-in-module-added-to-smartpath-update-from-modules-button.png)
+
+## Who can update a SmartPath
+
+- Editors can update the SmartPaths they own.
+- Users whose permission set includes **Enable Sync** for SmartPaths can update any SmartPath they can open.
+
+If you cannot update a SmartPath, its row on the module page shows who owns it.
+
+## How to see who changed a module or updated a SmartPath
+
+Go to **ADMIN > Audit Log**. Choose the **Type** "Module" to see module changes, such as segments added, removed, or reordered. Choose "SmartPath" to see updates. Each update lists where it was made, the segments added and removed, and how many learner records were updated.
+
+![Audit Log entries for module changes and SmartPath updates](/img/helpscout/authored/how-to-add-remove-segments-in-module-added-to-smartpath-audit-log.png)
 
 ## Making a segment optional instead of removing it
 
@@ -71,13 +104,9 @@ If you only want to stop enforcing a segment for a live SmartPath, you do not ha
 
 ![the Update Segments pop-up showing the Is Mandatory toggle per segment ](/img/helpscout/authored/how-to-add-remove-segments-in-module-added-to-smartpath-mrpxhusr.png)
 
-## Segment Addition/Deletion Sync
+## Which segment types are updated
 
-When segments are added or removed from a module, the same changes can be synced to the SmartPath. This ensures that learners always see the most current version of the module in their SmartPath.
-
-## Affected Segments
-
-The sync feature is applied to the following segment types:
+An update adds and removes segments of these types:
 
 - Quiz
 - SmartFeed
@@ -88,16 +117,17 @@ The sync feature is applied to the following segment types:
 - Learning Session
 - Action Item
 - Assignment
+- Attestation
 
-No change made inside a content/segment will be identified to sync a segment.
+Changes made inside an item in the module, such as editing a quiz's questions, are not copied by an update. Each SmartPath keeps its own copy of the items it already has.
 
-## Score & Completion Status
+## What happens to scores and completion
 
-For users who haven't completed the module yet, their score and completion status will be updated based on the synced content. Removing a segment a learner had completed also subtracts its points from their score, and can move them back to In Progress. For learners who have already completed the SmartPath, the completion status and scores will remain unchanged. Batches whose end date has passed are not updated by the sync. This ensures accurate tracking of learner progress.
+For users who haven't completed the module yet, their score and completion status are updated to match the new segments. Removing a segment a learner had completed also subtracts its points from their score, and can move them back to In Progress. For learners who have already completed the SmartPath, the completion status and scores will remain unchanged. Batches whose end date has passed are not updated. This ensures accurate tracking of learner progress.
 
-The sync feature also updates segment order: when you reorder segments in the module, the SmartPath and existing learner instances are rearranged to match the module's order on the next sync.
+An update also changes the segment order. When you reorder segments in the module, the SmartPath and its learners' records follow the new order.
 
-Following changes made in the module will not be applied in the sync feature:
+These changes are not applied by an update:
 
-- Editing an existing segment's access rules (e.g., visibility conditions, prerequisites) will not trigger a sync on its own. Rules attached to newly added segments are carried over when those segments sync.
-- If the segment included is a learning session, it will not get updated to the existing batches created for the SmartPath. The new learning session will be applied to the new batches that will get created for the SmartPath.
+- Editing an existing segment's access rules (e.g., visibility conditions, prerequisites) is not copied to SmartPaths that already have the segment. Rules attached to newly added segments are carried over when those segments are added.
+- A new Learning Session is not added to the existing batches of a SmartPath. It is included in batches created after the update.
