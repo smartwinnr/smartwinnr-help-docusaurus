@@ -5,16 +5,17 @@ description: This report shows all attempts for a specific coaching.
 slug: how-do-i-download-attempt-wise-coaching-report
 sidebar_position: 50
 last_update:
-  date: 2026-08-21
-  author: Sruthi Suresh
+  date: 2026-12-01
+  author: release-pipeline@smartwinnr.com
 customProps:
   roles: [editor, admin, orgadmin, lamadmin, superadmin]
-  privilege: aiCoaching
 tags:
   - ai-coaching
   - reports
-draft: false
+draft: true
 ---
+{/* release-draft: tag=v3.60.84 issue=10045 url=https://git.mobillionlabs.com/quizprompt/newquiz/-/issues/10045 rev=a4f7b3900abb */}
+{/* release-update: issue=10045 summary="Adds the SBI-only Reason column behavior for the attempt-wise coaching CSV report." */}
 
 > **At a glance** - This article explains how to download the Attempt-wise Coaching Report, which details all attempts for a specific coaching session.
 
@@ -80,3 +81,8 @@ Find the report you generated and click the download icon to save it.
 
 - The report will include all attempts made by participants, providing a comprehensive overview of engagement.
 - If you encounter issues downloading the report, check your internet connection or permissions.
+
+- For the **SBI** tenant, the CSV report includes a **Reason** column immediately after **Score Processing**.
+- When **Score Processing** is **Failed**, the **Reason** column shows the failure reason for video coaching or conversational coaching.
+- For other score processing statuses, the **Reason** column is blank.
+- Other tenants do not see this column.
