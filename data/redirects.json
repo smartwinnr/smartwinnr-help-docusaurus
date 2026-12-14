@@ -803,7 +803,7 @@
     },
     {
       "from": "/administration/kpi-gamification/how-to-view-the-data-and-leaderboard-for-scorecard",
-      "to": "/modules/kpi-gamification/features/how-to-view-the-data-and-leaderboard-for-scorecard"
+      "to": "/modules/kpi-gamification/reports-and-analytics/how-to-view-the-data-and-leaderboard-for-scorecard"
     },
     {
       "from": "/administration/kpi-gamification/index",
@@ -1215,7 +1215,7 @@
     },
     {
       "from": "/modules/kpi-gamification/how-to-view-the-data-and-leaderboard-for-scorecard",
-      "to": "/modules/kpi-gamification/features/how-to-view-the-data-and-leaderboard-for-scorecard"
+      "to": "/modules/kpi-gamification/reports-and-analytics/how-to-view-the-data-and-leaderboard-for-scorecard"
     },
     {
       "from": "/modules/kpi-gamification/leaderboards-of-a-competition",
@@ -2096,6 +2096,18 @@
     {
       "from": "/modules/kpi-gamification/features/detailed-explanation-of-reports",
       "to": "/modules/kpi-gamification/reports-and-analytics/detailed-explanation-of-reports"
+    },
+    {
+      "from": "/modules/kpi-gamification/features/how-to-view-the-data-and-leaderboard-for-scorecard",
+      "to": "/modules/kpi-gamification/reports-and-analytics/how-to-view-the-data-and-leaderboard-for-scorecard"
+    },
+    {
+      "from": "/modules/competition/create-and-manage/view-accumulated-scores-team-competition",
+      "to": "/modules/competition/for-managers/view-accumulated-scores-team-competition"
+    },
+    {
+      "from": "/modules/competition/features/how-to-read-competition-leaderboard-data",
+      "to": "/modules/competition/reports-and-analytics/how-to-read-competition-leaderboard-data"
     }
   ]
 }

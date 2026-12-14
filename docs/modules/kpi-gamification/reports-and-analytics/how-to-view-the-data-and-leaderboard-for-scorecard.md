@@ -9,7 +9,6 @@ last_update:
   author: Anagha Isal
 customProps:
   roles: [editor, admin, orgadmin, lamadmin, superadmin]
-  privilege: kpi
 tags:
   - kpi
   - gamification

@@ -8,7 +8,7 @@ last_update:
   date: 2026-09-16
   author: Sandeep Bhuthagaddala
 customProps:
-  roles: [editor, admin, orgadmin, lamadmin, superadmin]
+  roles: [manager, editor, admin, orgadmin, lamadmin, superadmin]
 draft: false
 tags: ["competition"]
 ---
