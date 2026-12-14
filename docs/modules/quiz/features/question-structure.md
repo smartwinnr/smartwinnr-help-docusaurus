@@ -62,7 +62,7 @@ With Matching questions, participants pair items in Left Hand side column to ite
 
 A Hotspot question presents an image to the learner and asks them to select a particular area from the image as the correct answer. For example, locate the heart in human anatomy, where the image of Human Anatomy is shown to the learner.
 
-[Click here for more information on Hotspot questions](/modules/quiz/features/how-to-create-a-hotspot-question)
+[Click here for more information on Hotspot questions](/modules/quiz/create-and-manage/how-to-create-a-hotspot-question)
 
 * **Re-Order Question**
 
