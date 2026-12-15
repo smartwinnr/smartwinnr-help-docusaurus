@@ -5,7 +5,7 @@ description: Change the segments of a module, then update every SmartPath that u
 slug: how-to-add-remove-segments-in-module-added-to-smartpath
 sidebar_position: 297
 last_update:
-  date: 2026-12-11
+  date: 2026-12-15
   author: Charan
 source:
   helpscout_id: 696c7d311e938328836da344
@@ -81,9 +81,11 @@ The update runs in the background, so you can leave the page and come back. When
 
 ## How to update a single SmartPath from its own page
 
-You can also update one SmartPath without opening the module. Open the SmartPath and click **Update from modules**. This button appears when one of the SmartPath's modules has changed. Review the confirmation and click **Update SmartPath**.
+You can also update one SmartPath without opening the module. When one of its modules has changed, a notice appears at the top of the SmartPath page. It sums up what an update would do. The SmartPath name is also marked **Earlier version**. Click **Review update**, check the confirmation and click **Update SmartPath**. The notice goes away once the SmartPath has the latest version.
 
-![The Update from modules button on a SmartPath page](/img/helpscout/authored/how-to-add-remove-segments-in-module-added-to-smartpath-update-from-modules-button.png)
+Some SmartPaths cannot be updated, for example archived ones. For these, the notice says why and what to do instead.
+
+![The notice on a SmartPath page whose modules have changed, with the Review update button](/img/helpscout/authored/how-to-add-remove-segments-in-module-added-to-smartpath-review-update-notice.png)
 
 ## Who can update a SmartPath
 
