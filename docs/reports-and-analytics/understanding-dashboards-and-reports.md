@@ -5,7 +5,7 @@ description: "Review module dashboards to track participation, performance, coac
 slug: understanding-dashboards-and-reports
 sidebar_position: 265
 last_update:
-  date: 2026-12-07
+  date: 2026-12-15
   author: Manaswini V
 customProps:
   owner: jazz.k@smartwinnr.com
@@ -181,6 +181,10 @@ It includes **Coachees Assigned**, **Completed Sessions**, **Completion %**, **T
 Use **Competency Analysis** to review competency ratings, track changes over time, and compare coach assessments with coachee self-assessments.
 
 It includes **Competency Score Distribution**, **Competency Score Trend**, **Competency Snapshot**, **Competency Detail**, **Self-Awareness Distribution**, **Gap Trend Over Time**, and **Perception Gap by Competency**.
+
+For more information, refer to the following article: 
+
+- [Understanding the Field Coaching Dashboard](https://help.smartwinnr.com/modules/field-coaching/reports-and-analytics/what-is-the-field-coaching-dashboard?utm_source=chatgpt.com).
 
 :::note
 Some sections may show **No data available** when the selected filters or period return no results.

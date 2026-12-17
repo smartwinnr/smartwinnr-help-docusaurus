@@ -5,15 +5,17 @@ description: "This article shows you how to download various field coaching comp
 slug: download-field-coaching-completion-report
 sidebar_position: 20
 last_update:
-  date: 2026-11-06
+  date: 2026-12-15
   author: release-pipeline@smartwinnr.com
 customProps:
   owner: jazz.k@smartwinnr.com
   roles: [editor, admin, orgadmin, lamadmin, superadmin]
-draft: false
+draft: true
 tags: ["field-coaching"]
 ---
+{/* release-draft: tag=v3.61.15 issue=10115 url=https://git.mobillionlabs.com/quizprompt/newquiz/-/issues/10115 rev=9a0f5c4bc5fe */}
 {/* release-draft: tag=v3.60.32 issue=9925 url=https://git.mobillionlabs.com/quizprompt/newquiz/-/issues/9925 rev=4bba447fb75f */}
+{/* release-update: issue=10115 summary="Adds a note that field coaching report downloads skip coaching assignments with missing coach or coachee IDs instead of failing." */}
 
 > **At a glance** - Learn how to download different types of field coaching completion reports for analysis and tracking.
 
@@ -95,3 +97,5 @@ Click on the **Download Report** to download the report with these details.
 - Always check the date range to ensure you are downloading the correct data.
 - Use the combined report for a holistic view of all coaching sessions.
 - Keep an eye on the sticky notes for updates on report generation status.
+
+- Report downloads handle coaching assignments with missing coach or coachee IDs by skipping those entries instead of stopping the download.

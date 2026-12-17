@@ -5,19 +5,21 @@ description: Change the segments of a module, then update every SmartPath that u
 slug: how-to-add-remove-segments-in-module-added-to-smartpath
 sidebar_position: 297
 last_update:
-  date: 2026-12-15
-  author: Charan
+  date: 2026-12-16
+  author: release-pipeline@smartwinnr.com
 source:
   helpscout_id: 696c7d311e938328836da344
   helpscout_url: >-
     https://help.smartwinnr.com/article/297-how-to-update-add-remove-segments-from-module-in-smartpath
 customProps:
   roles: [editor, admin, orgadmin, lamadmin, superadmin]
-  privilege: smartpaths
 tags:
   - smartpath
   - admin
+draft: true
 ---
+{/* release-draft: tag=v3.61.21 issue=10137 url=https://git.mobillionlabs.com/quizprompt/newquiz/-/issues/10137 rev=b3ea3fca32e7 */}
+{/* release-update: issue=10137 summary="Adds the quiz review and release behavior that now applies to module quizzes before SmartPaths can copy them." */}
 
 > **At a glance** - Change a module's segments, then update the SmartPaths that use it from the module page.
 
@@ -32,6 +34,8 @@ Use this when a module is already part of a SmartPath. Learners who are still ta
 - You reordered the segments.
 
 Updating is optional. A SmartPath that you do not update keeps working with its current version of the module.
+
+Use this when you also want quiz changes in a module to go through the quiz review and release lifecycle before they are copied into SmartPaths. If a quiz in the module is still in draft or review, you cannot add the module to a SmartPath or update SmartPaths from the module until that quiz is released.
 
 ## How to change a module and update its SmartPaths
 
@@ -54,6 +58,8 @@ The **Used in SmartPaths.** panel at the top of the module page lists the SmartP
 - **Cannot be updated** shows the reason, for example that the SmartPath is archived.
 
 ![The Used in SmartPaths panel with three SmartPaths on an earlier version of the module](/img/helpscout/authored/how-to-add-remove-segments-in-module-added-to-smartpath-panel-earlier-version.png)
+
+The module page also shows each quiz's lifecycle stage. If a quiz is still in draft or review, the module page blocks adding the module to a SmartPath and updating SmartPaths from the module, and the message names the quiz.
 
 ### 4. Update one SmartPath or all of them
 
@@ -123,6 +129,8 @@ An update adds and removes segments of these types:
 
 Changes made inside an item in the module, such as editing a quiz's questions, are not copied by an update. Each SmartPath keeps its own copy of the items it already has.
 
+Module quizzes are included only after they are released through the quiz lifecycle. Quizzes already copied into SmartPaths, competition quizzes, and event quizzes are not affected by this review and release flow.
+
 ## What happens to scores and completion
 
 For users who haven't completed the module yet, their score and completion status are updated to match the new segments. Removing a segment a learner had completed also subtracts its points from their score, and can move them back to In Progress. For learners who have already completed the SmartPath, the completion status and scores will remain unchanged. Batches whose end date has passed are not updated. This ensures accurate tracking of learner progress.
@@ -133,3 +141,11 @@ These changes are not applied by an update:
 
 - Editing an existing segment's access rules (e.g., visibility conditions, prerequisites) is not copied to SmartPaths that already have the segment. Rules attached to newly added segments are carried over when those segments are added.
 - A new Learning Session is not added to the existing batches of a SmartPath. It is included in batches created after the update.
+
+## Things to know
+
+- This applies only when your organization uses a quiz lifecycle.
+- A module quiz created before this change is treated as released.
+- Releasing a module quiz does not assign it to anyone.
+- A module quiz duplicated from a released library quiz starts released.
+- Form templates are not included yet.

@@ -6,13 +6,15 @@ slug: set-up-automatic-enrollment-through-the-coaching-link
 sidebar_position: 251
 last_update:
   date: 2026-12-08
-  author: Sai Charan Reddy Thummala
+  author: release-pipeline@smartwinnr.com
 customProps:
   owner: sai.charanreddyt@smartwinnr.com
   roles: [editor, admin, orgadmin, lamadmin, superadmin]
 tags: ["video-coaching", "integration", "settings"]
-draft: false
+draft: true
 ---
+{/* release-draft: tag=v3.60.98 issue=10085 url=https://git.mobillionlabs.com/quizprompt/newquiz/-/issues/10085 rev=1dcfb479b926 */}
+{/* release-update: issue=10085 summary="Adds the new enrollment switch behavior and the View page link placement for LMS coachings." */}
 
 > **At a glance** - When a coaching is delivered through your LMS, you can let eligible learners enroll automatically from the coaching link. SmartWinnr assigns a coach by the rule you choose, and completion still goes back to your LMS.
 
@@ -43,7 +45,7 @@ Use automatic enrollment when you want to:
 Scroll to **Extras and integrations**. Under **Integrations**, make sure **Integrate with xApi** is turned on.
 
 ### 3. Turn on enrollment through the link
-Under **Self Registration**, select **Allow Enrollment Through the Coaching Link**. The coach assignment options appear below it.
+Under **Self Registration**, turn on **Allow Enrollment Through the Coaching Link**. The switch is off by default, and the coach assignment options appear below it.
 
 ![Self Registration group with the setting turned on](/img/helpscout/authored/authored-mxej4g7e.png)
 
@@ -113,3 +115,11 @@ If a learner cannot start the coaching from the link, they may see one of these 
 | Your profile is missing a team assignment, so this session cannot be started. | The learner's profile has no sub-division. | Add the learner to a sub-division in their user profile. |
 | Only learners can register for a coaching session. | The account opening the link is not a learner account. | Open the link with a learner account. |
 | No coach could be assigned to you for this session. | No coach matched the rule you chose. | Choose a **Fallback Coach** under **More Options**. |
+
+:::note
+On the **View** page, the **Copy Coaching Link** buttons appear next to **Allow Enrollment Through the Coaching Link**.
+:::
+
+:::note
+When a learner opens the coaching link from the LMS, SmartWinnr enrolls the learner as a participant and sends completion back to the LMS through xApi.
+:::

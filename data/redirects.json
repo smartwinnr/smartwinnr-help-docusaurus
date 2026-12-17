@@ -259,7 +259,7 @@
     },
     {
       "from": "/administration/quiz-module/how-to-activate-automatic-reminders-for-your-quizzes",
-      "to": "/modules/quiz/assign-and-schedule/how-to-activate-automatic-reminders-for-your-quizzes"
+      "to": "/modules/quiz/settings-and-permissions/how-to-activate-automatic-reminders-for-your-quizzes"
     },
     {
       "from": "/administration/quiz-module/how-to-add-a-video-to-a-question",
@@ -459,7 +459,7 @@
     },
     {
       "from": "/administration/smartpath-module/how-to-send-an-absent-reminder-to-participants-by-the-trainer-to-improve-attendance",
-      "to": "/modules/smartpath/assign-and-schedule/how-to-send-an-absent-reminder-to-participants-by-the-trainer-to-improve-attendance"
+      "to": "/modules/smartpath/settings-and-permissions/how-to-send-an-absent-reminder-to-participants-by-the-trainer-to-improve-attendance"
     },
     {
       "from": "/administration/smartpath-module/how-to-view-the-smartpath-analytics",
@@ -559,7 +559,7 @@
     },
     {
       "from": "/administration/field-coaching-module/how-to-add-competencies-for-field-coaching",
-      "to": "/modules/field-coaching/create-and-manage/how-to-add-competencies-for-field-coaching"
+      "to": "/modules/field-coaching/settings-and-permissions/how-to-add-competencies-for-field-coaching"
     },
     {
       "from": "/administration/field-coaching-module/how-to-create-field-coaching-template",
@@ -847,11 +847,11 @@
     },
     {
       "from": "/administration/notifications/bulk-custom-notifications",
-      "to": "/modules/notifications/assign-and-schedule/bulk-custom-notifications"
+      "to": "/modules/notifications/features/bulk-custom-notifications"
     },
     {
       "from": "/administration/notifications/custom-notifications",
-      "to": "/modules/notifications/assign-and-schedule/custom-notifications"
+      "to": "/modules/notifications/features/custom-notifications"
     },
     {
       "from": "/administration/notifications/how-to-add-or-remove-users-to-a-chat-group",
@@ -1063,7 +1063,7 @@
     },
     {
       "from": "/modules/field-coaching/how-to-add-competencies-for-field-coaching",
-      "to": "/modules/field-coaching/create-and-manage/how-to-add-competencies-for-field-coaching"
+      "to": "/modules/field-coaching/settings-and-permissions/how-to-add-competencies-for-field-coaching"
     },
     {
       "from": "/modules/field-coaching/how-to-create-field-coaching-template",
@@ -1255,11 +1255,11 @@
     },
     {
       "from": "/modules/notifications/bulk-custom-notifications",
-      "to": "/modules/notifications/assign-and-schedule/bulk-custom-notifications"
+      "to": "/modules/notifications/features/bulk-custom-notifications"
     },
     {
       "from": "/modules/notifications/custom-notifications",
-      "to": "/modules/notifications/assign-and-schedule/custom-notifications"
+      "to": "/modules/notifications/features/custom-notifications"
     },
     {
       "from": "/modules/notifications/how-to-add-or-remove-users-to-a-chat-group",
@@ -1307,7 +1307,7 @@
     },
     {
       "from": "/modules/quiz/how-to-activate-automatic-reminders-for-your-quizzes",
-      "to": "/modules/quiz/assign-and-schedule/how-to-activate-automatic-reminders-for-your-quizzes"
+      "to": "/modules/quiz/settings-and-permissions/how-to-activate-automatic-reminders-for-your-quizzes"
     },
     {
       "from": "/modules/quiz/how-to-add-a-video-to-a-question",
@@ -1551,7 +1551,7 @@
     },
     {
       "from": "/modules/smartpath/how-to-send-an-absent-reminder-to-participants-by-the-trainer-to-improve-attendance",
-      "to": "/modules/smartpath/assign-and-schedule/how-to-send-an-absent-reminder-to-participants-by-the-trainer-to-improve-attendance"
+      "to": "/modules/smartpath/settings-and-permissions/how-to-send-an-absent-reminder-to-participants-by-the-trainer-to-improve-attendance"
     },
     {
       "from": "/modules/smartpath/how-to-view-the-smartpath-analytics",
@@ -1987,7 +1987,7 @@
     },
     {
       "from": "/modules/field-coaching/features/how-to-add-competencies-for-field-coaching",
-      "to": "/modules/field-coaching/create-and-manage/how-to-add-competencies-for-field-coaching"
+      "to": "/modules/field-coaching/settings-and-permissions/how-to-add-competencies-for-field-coaching"
     },
     {
       "from": "/modules/video-coaching/for-learners/what-are-coaching-deep-links",
@@ -2062,6 +2062,10 @@
       "to": "/modules/field-coaching/create-and-manage/how-to-create-field-coaching"
     },
     {
+      "from": "/modules/field-coaching/assign-and-schedule/how-to-assign-users-to-field-coaching",
+      "to": "/modules/field-coaching/create-and-manage/how-to-assign-users-to-field-coaching"
+    },
+    {
       "from": "/modules/conversation-intelligence/features/how-to-record-conversation-intelligence",
       "to": "/modules/conversation-intelligence/for-learners/how-to-record-conversation-intelligence"
     },
@@ -2106,40 +2110,12 @@
       "to": "/modules/competition/reports-and-analytics/how-to-read-competition-leaderboard-data"
     },
     {
-      "from": "/modules/field-coaching/create-and-manage/how-to-assign-users-to-field-coaching",
-      "to": "/modules/field-coaching/assign-and-schedule/how-to-assign-users-to-field-coaching"
+      "from": "/modules/smartpath/reports-and-analytics/how-can-i-track-improvement-in-smartpath-progress",
+      "to": "/modules/smartpath/reports-and-analytics/Understanding-the-smartpath-progress-report"
     },
     {
-      "from": "/modules/quiz/settings-and-permissions/how-to-activate-automatic-reminders-for-your-quizzes",
-      "to": "/modules/quiz/assign-and-schedule/how-to-activate-automatic-reminders-for-your-quizzes"
-    },
-    {
-      "from": "/modules/smartpath/create-and-manage/how-to-bulk-upload-users-into-smartpath-batches",
-      "to": "/modules/smartpath/assign-and-schedule/how-to-bulk-upload-users-into-smartpath-batches"
-    },
-    {
-      "from": "/modules/smartpath/create-and-manage/how-to-manage-smartpath-batches",
-      "to": "/modules/smartpath/assign-and-schedule/how-to-manage-smartpath-batches"
-    },
-    {
-      "from": "/modules/smartpath/create-and-manage/how-to-auto-enroll-new-joiners-into-a-smartpath",
-      "to": "/modules/smartpath/assign-and-schedule/how-to-auto-enroll-new-joiners-into-a-smartpath"
-    },
-    {
-      "from": "/modules/smartpath/for-learners/unassign-users-smartpath",
-      "to": "/modules/smartpath/assign-and-schedule/unassign-users-smartpath"
-    },
-    {
-      "from": "/modules/smartpath/settings-and-permissions/how-to-send-an-absent-reminder-to-participants-by-the-trainer-to-improve-attendance",
-      "to": "/modules/smartpath/assign-and-schedule/how-to-send-an-absent-reminder-to-participants-by-the-trainer-to-improve-attendance"
-    },
-    {
-      "from": "/modules/notifications/features/custom-notifications",
-      "to": "/modules/notifications/assign-and-schedule/custom-notifications"
-    },
-    {
-      "from": "/modules/notifications/features/bulk-custom-notifications",
-      "to": "/modules/notifications/assign-and-schedule/bulk-custom-notifications"
+      "from": "/modules/field-coaching/create-and-manage/how-to-add-competencies-for-field-coaching",
+      "to": "/modules/field-coaching/settings-and-permissions/how-to-add-competencies-for-field-coaching"
     }
   ]
 }
