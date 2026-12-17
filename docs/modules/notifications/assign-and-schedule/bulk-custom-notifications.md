@@ -9,7 +9,6 @@ last_update:
   author: Sruthi Suresh
 customProps:
   roles: [editor, admin, orgadmin, lamadmin, superadmin]
-  privilege: customNotifications
 tags:
   - notifications
 draft: false

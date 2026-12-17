@@ -15,7 +15,6 @@ source:
     /modules/quiz/settings-and-permissions/how-to-activate-automatic-reminders-for-your-quizzes
 customProps:
   roles: [editor, admin, orgadmin, lamadmin, superadmin]
-  privilege: quiz
 tags:
   - quiz
   - settings

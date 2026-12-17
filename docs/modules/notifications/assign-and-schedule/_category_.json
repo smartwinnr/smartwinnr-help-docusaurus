@@ -1,0 +1,25 @@
+{
+  "label": "Assign & Schedule",
+  "position": 4,
+  "collapsible": true,
+  "collapsed": true,
+  "link": {
+    "type": "generated-index",
+    "title": "Assign & Schedule",
+    "slug": "/modules/notifications/assign-and-schedule"
+  },
+  "customProps": {
+    "roles": [
+      "editor",
+      "admin",
+      "orgadmin",
+      "lamadmin",
+      "superadmin"
+    ],
+    "anyPrivilege": [
+      "customNotifications",
+      "notifications",
+      "chat"
+    ]
+  }
+}

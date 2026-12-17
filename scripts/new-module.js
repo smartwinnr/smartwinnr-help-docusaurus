@@ -1,6 +1,6 @@
 #!/usr/bin/env node
 /**
- * Scaffold a new docs module so it starts life on the canonical 8-leaf
+ * Scaffold a new docs module so it starts life on the canonical 9-leaf
  * template. This creates ONLY the two things the rest of the pipeline can't
  * infer on its own:
  *
@@ -21,9 +21,8 @@
  *   node scripts/cascade-module-privilege.js      # push module privilege down
  *   npm run audit:gates                           # verify (must be clean)
  *
- * The 8 canonical leaves (Assign & Schedule is being deprecated - do not add
- * new content there):
- *   for-learners, for-managers, create-and-manage, features,
+ * The 9 canonical leaves:
+ *   for-learners, for-managers, create-and-manage, assign-and-schedule, features,
  *   reports-and-analytics, settings-and-permissions, best-practices,
  *   faqs-and-troubleshooting
  *
@@ -166,9 +165,9 @@ console.log(`  + docs/modules/${slug}/index.mdx`);
 console.log('');
 console.log('Next steps:');
 console.log(`  1. Add articles under docs/modules/${slug}/<leaf>/ using the canonical leaf names:`);
-console.log('       for-learners  for-managers  create-and-manage  features');
+console.log('       for-learners  for-managers  create-and-manage  assign-and-schedule  features');
 console.log('       reports-and-analytics  settings-and-permissions  best-practices  faqs-and-troubleshooting');
-console.log('     (the authoring wizard offers these automatically; do NOT add assign-and-schedule - deprecating)');
+console.log('     (the authoring wizard offers these automatically)');
 console.log('  2. Stamp canonical labels/positions and gates:');
 console.log('       node scripts/write-subsection-categories.js');
 console.log('       node scripts/restamp-subsection-gates.js');

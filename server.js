@@ -2963,23 +2963,12 @@ const CANONICAL_SUBFOLDERS = new Set([
   'features', 'reports-and-analytics', 'settings-and-permissions',
   'best-practices', 'faqs-and-troubleshooting',
 ]);
-/** Canonical leaves being phased out: articles already in one keep
- *  resolving, but no module may START one. The wizard UI hides these, yet
- *  33618965 still opened field-coaching/assign-and-schedule server-side. */
-const DEPRECATED_SUBFOLDERS = new Set(['assign-and-schedule']);
-function isDeprecatedNewLeaf(moduleSlug, sub) {
-  return DEPRECATED_SUBFOLDERS.has(sub)
-    && !fsSync.existsSync(path.join(MODULES_ROOT, String(moduleSlug || ''), sub));
-}
 /** Reason string when a module sub-folder is not canonical, or null when it
  *  is. Modules draw ALL their leaves from CANONICAL_SUBFOLDERS - custom
  *  folders (e.g. `editors`, `reports-analytics`) are rejected so the tree
  *  stays uniform and audit-gates.js stays clean. Sections (docs/<section>/)
  *  are NOT subject to this - they may have arbitrary sub-folders. */
 function canonicalSubfolderError(sub, moduleSlug) {
-  if (isDeprecatedNewLeaf(moduleSlug, sub)) {
-    return `"${sub}" is being retired and can't be started in a new module. Use create-and-manage or features instead.`;
-  }
   if (isModuleSubfolder(moduleSlug, sub)) return null;
   const declared = moduleSubSections(moduleSlug).map((x) => x.slug);
   return `"${sub}" is not a standard module folder. Modules use a fixed set: ${[...CANONICAL_SUBFOLDERS, ...declared].join(', ')}.`;
@@ -5752,7 +5741,7 @@ function resolveAnyDocPath(relPath) {
  *  docs/<section>[/<sub>] or docs/modules/<module>/<canonical-sub>.
  *  Must already exist on disk. */
 /** A canonical module leaf that simply hasn't been started yet is a legitimate
- *  destination - the 8-leaf template defines it, and a leaf materializes when
+ *  destination - the 9-leaf template defines it, and a leaf materializes when
  *  its first article lands. 46 of the 126 offered leaves are in that state, and
  *  resolveAnyDocDir's existence check turned every one of them into a 400
  *  ("Folder not found") *after* the author had written their brain dump.
@@ -5761,7 +5750,7 @@ function resolveAnyDocPath(relPath) {
 function ensureCanonicalModuleLeaf(dirRel, author) {
   const m = /^docs\/modules\/([a-z0-9-]+)\/([a-z0-9-]+)$/.exec(String(dirRel || '').replace(/\\/g, '/'));
   if (!m) return false;
-  if (canonicalSubfolderError(m[2], m[1])) return false;  // custom or retired leaf
+  if (canonicalSubfolderError(m[2], m[1])) return false;  // custom leaf
   if (!fsSync.existsSync(path.join(MODULES_ROOT, m[1]))) return false;  // unknown module
   if (fsSync.existsSync(path.join(MODULES_ROOT, m[1], m[2]))) return false;
   return ensureSubfolderCategory(m[1], m[2], author);
@@ -6270,9 +6259,6 @@ app.post('/api/admin/authoring/move', requireRole('superadmin'), async (req, res
       }
       if (!isModuleSubfolder(m[1], m[2]) && !fsSync.existsSync(path.join(__dirname, toDirRel))) {
         return res.status(400).json({ error: 'That folder does not exist in this module.' });
-      }
-      if (isDeprecatedNewLeaf(m[1], m[2])) {
-        return res.status(400).json({ error: canonicalSubfolderError(m[2], m[1]) });
       }
       toDirAbs = path.join(__dirname, toDirRel);
     } else {
@@ -6844,9 +6830,6 @@ app.post('/api/admin/authoring/folders', requireRole('superadmin'), (req, res) =
         return res.status(400).json({
           error: `Modules use a fixed set of folders and "${cleanLabel}" isn't one of them. Choose a standard folder: ${[...CANONICAL_SUBFOLDERS, ...moduleSubSections(moduleSlug).map((x) => x.slug)].join(', ')}.`,
         });
-      }
-      if (isDeprecatedNewLeaf(moduleSlug, slug)) {
-        return res.status(400).json({ error: canonicalSubfolderError(slug, moduleSlug) });
       }
       // Canonical name: the gate audit demands the exact template gate -
       // reuse the canonical scaffolder (template roles + module privilege),

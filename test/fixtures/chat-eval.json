@@ -130,7 +130,7 @@
     {
       "id": "new-joiners",
       "question": "Can new joiners be automatically enrolled into onboarding training?",
-      "expect": ["modules/smartpath/create-and-manage/how-to-auto-enroll-new-joiners-into-a-smartpath.md"],
+      "expect": ["modules/smartpath/assign-and-schedule/how-to-auto-enroll-new-joiners-into-a-smartpath.md"],
       "facts": ["new joiner|auto"]
     },
     {

@@ -9,11 +9,9 @@ import PersistenceStatus from '@site/src/components/admin/authoring/PersistenceS
 import {useMarkdownHtml} from '@site/src/lib/markdown-preview';
 import {WIZARD_STORAGE_KEY, parseDocPath, slugify, checkTitleShape, parseFrontmatterFields, replaceFrontmatterFields, SUB_FOLDERS} from '@site/src/lib/authoring';
 
-// Canonical module folders the wizard offers for creation. Excludes the
-// deprecating `assign-and-schedule` (still accepted server-side for existing
-// content, but not offered for new folders). Modules draw ALL their leaves
-// from this fixed set; sections may have arbitrary folders.
-const MODULE_CANONICAL_SUBS = SUB_FOLDERS.filter((s) => s.value !== 'assign-and-schedule');
+// Canonical module folders the wizard offers for creation. Modules draw ALL
+// their leaves from this fixed set; sections may have arbitrary folders.
+const MODULE_CANONICAL_SUBS = SUB_FOLDERS;
 import {TagPicker} from '@site/src/components/admin/authoring/TagPicker';
 import styles from './styles.module.css';
 

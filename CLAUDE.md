@@ -343,12 +343,12 @@ npm run lint:docs:fix && npm run typecheck && npm run build
 node server.js & npm run index-internal                          # re-embed into ChromaDB
 ```
 
-## Module sub-folder template (the "8-leaf" layout)
+## Module sub-folder template (the "9-leaf" layout)
 
 Every module under `docs/modules/<m>/` is built from ONE canonical set of leaf
 sub-folders. The source of truth is `SUB_FOLDERS` in `src/lib/authoring.ts`
 (mirrored by `scripts/write-subsection-categories.js` and
-`scripts/restamp-subsection-gates.js`). The 8 leaves every module should draw
+`scripts/restamp-subsection-gates.js`). The 9 leaves every module should draw
 from - with their canonical gate:
 
 | Leaf dir | Label | Roles gate |
@@ -356,6 +356,7 @@ from - with their canonical gate:
 | `for-learners` | For Learners | all roles + module privilege |
 | `for-managers` | For Managers | manager+ + `managerView` |
 | `create-and-manage` | Create & Manage | editor+ + module privilege |
+| `assign-and-schedule` | Assign & Schedule | editor+ + module privilege |
 | `features` | Features | editor+ + module privilege |
 | `reports-and-analytics` | Reports & Analytics | editor+ + module privilege |
 | `settings-and-permissions` | Settings & Permissions | editor+ + module privilege |
@@ -363,9 +364,6 @@ from - with their canonical gate:
 | `faqs-and-troubleshooting` | FAQs & Troubleshooting | all roles + module privilege |
 
 Notes / gotchas:
-- **`assign-and-schedule` is being deprecated.** It is still in `SUB_FOLDERS`
-  (9th entry) but do NOT author new content there. `audit:gates` treats it as
-  known; everything else outside the table warns as an "unknown sub-folder".
 - **Only canonical, correctly-spelled dir names count.** Variants like
   `reports-analytics`, `faqs-troubleshooting`, or one-off names like `editors`
   are flagged by `npm run audit:gates` and must be renamed/merged. The folder
