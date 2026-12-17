@@ -251,8 +251,8 @@
     },
     "content-center": {
       "label": "Content Center",
-      "tagline": "One repository to create, review, publish, and version learning content.",
-      "description": "Content Centre is a central repository for managing SmartWinnr content, supporting its creation, review, publishing, archiving, versioning, and use across different experiences.",
+      "tagline": "Keep all approved training and sales content in one governed library.",
+      "description": "The Content Center is the single place where all your approved training and sales content lives, so reps always find the right material without searching across emails and shared drives. Content is organized into folders, categories and tags, and access is set by department, role, business unit or country. Review and approval happen before anything is published, and version control and expiry dates retire outdated material automatically. Reps get the latest approved content in the field, on web or mobile, so customer conversations stay consistent and compliant. Admins and trainers save time because one update reaches every audience that needs it.",
       "keyFeatures": [],
       "who": "",
       "ctaEmail": "admin@your-org.com",
@@ -260,8 +260,8 @@
     },
     "actionplanning": {
       "label": "Action Planning",
-      "tagline": "Quarterly plans built from past performance, with manager review.",
-      "description": "Helps learners build quarterly action plans grounded in their past performance. Managers review each plan and track progress against it through the quarter.",
+      "tagline": "Build quarterly plans from past performance and track them through manager review.",
+      "description": "Action Planning is a structured quarterly planning process that helps reps build a plan from their past sales or visit performance. Organizations configure it as a multi-step process, typically running from reviewing previous performance to creating the current quarter plan, manager review, completing actions, and periodic reviews. Managers can track each plan's status, review it, add comments and inputs, give feedback, and update the status as the rep progresses. This keeps reps and managers in continuous contact throughout the planning period. Planning activity can be viewed across users, teams and periods in the Annual Planner and reports.",
       "keyFeatures": [],
       "who": "",
       "ctaEmail": "admin@your-org.com",
@@ -277,18 +277,18 @@
       "privilege": "conversationintelligence"
     },
     "dashboard": {
-      "label": "Dashboard Config",
-      "tagline": "We will use banners in dashboard creation",
-      "description": "We will use banners in dashboard creation",
+      "label": "Dashboard Configuration",
+      "tagline": "Choose what your dashboards show, and who sees it.",
+      "description": "Dashboard Configuration puts you in control of how your team's learning, practice and readiness data is presented, so every leader sees what matters most to them. Admins choose which measures appear and filter the data by period, brand, region, team or role. Access is set by role, so managers and leaders only see the data relevant to them. Once set up, each audience gets a clear, up-to-date picture without anyone building reports by hand. The result is faster decisions, better-targeted coaching and a clear line between your enablement effort and the outcomes it delivers.",
       "keyFeatures": [],
       "who": "",
       "ctaEmail": "admin@your-org.com",
       "privilege": "banner"
     },
     "readiness-index": {
-      "label": "Readiness Index",
-      "tagline": "Readiness Index - SmartWinnr module.",
-      "description": "Readiness Index - SmartWinnr module.",
+      "label": "Sales Readiness Index",
+      "tagline": "Measure how ready your sales force is.",
+      "description": "The Sales Readiness Index is a single score that shows how prepared a rep, a team or a whole region is to perform in the field. It combines three components: knowledge from quizzes and learning, skill from AI role-play and practice, and engagement from how consistently people take part. Leaders can use it to see where the strengths and gaps are and to compare readiness across teams, brands and regions. Managers can quickly spot which reps need support and focus their attention where it will matter most. Because the score is tracked over time, it also shows whether readiness is improving after training and practice.",
       "keyFeatures": [],
       "who": "",
       "ctaEmail": "admin@your-org.com",
