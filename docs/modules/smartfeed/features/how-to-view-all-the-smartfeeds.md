@@ -7,15 +7,16 @@ description: >-
 slug: how-to-view-all-the-smartfeeds
 sidebar_position: 32
 last_update:
-  date: 2026-09-01
-  author: Aswani TK
+  date: 2026-12-18
+  author: release-pipeline@smartwinnr.com
 customProps:
   roles: [editor, admin, orgadmin, lamadmin, superadmin]
-  privilege: content
 tags:
   - smartfeed
-draft: false
+draft: true
 ---
+{/* release-draft: tag=v3.61.23 issue=10131 url=https://git.mobillionlabs.com/quizprompt/newquiz/-/issues/10131 rev=886f99de8be6 */}
+{/* release-update: issue=10131 summary="Adds the updated SmartFeeds search behavior, including broader search coverage, PDF and image text search, relevance ranking, suggestions, and Search by filtering." */}
 
 > **At a glance** - SmartWinnr enables you to view all SmartFeeds you have created and those created by others that you can access.
 
@@ -60,3 +61,7 @@ SmartWinnr allows you to view SmartFeeds created by other editors, provided you 
 This tab displays all SmartFeeds created by other editors that you have been granted access to. From here, you can view the SmartFeed details and, if permitted, access related analytics and history.
 
 ![This tab displays all SmartFeeds created by other editors that you have been granted access to. From here, you can view the SmartFeed details.](/img/helpscout/editors/how-to-view-all-the-smartfeeds-2.png)
+
+Use the search box on the SmartFeeds listing page to find SmartFeeds by title, description, post text, tags, competencies, resource tags, podcast episode titles, file names, division, or creator. When document indexing is turned on, the search also includes text inside attached PDFs and images. Results appear in relevance order. In the new view, you can also see search suggestions as you type and use **Search by** to narrow results to Title, Content, Tags, Created By, or Division. The search box includes a clear button.
+
+You can also search accessible SmartFeeds using the same search box and filters. In the new view, suggestions appear as you type, and **Search by** helps you narrow the results before you open a SmartFeed.

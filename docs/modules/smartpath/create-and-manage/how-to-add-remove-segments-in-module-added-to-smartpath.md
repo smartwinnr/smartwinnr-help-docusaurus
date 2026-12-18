@@ -5,7 +5,7 @@ description: Change the segments of a module, then update every SmartPath that u
 slug: how-to-add-remove-segments-in-module-added-to-smartpath
 sidebar_position: 297
 last_update:
-  date: 2026-12-16
+  date: 2026-12-18
   author: release-pipeline@smartwinnr.com
 source:
   helpscout_id: 696c7d311e938328836da344
@@ -18,7 +18,9 @@ tags:
   - admin
 draft: true
 ---
+{/* release-draft: tag=v3.61.23 issue=10149 url=https://git.mobillionlabs.com/quizprompt/newquiz/-/issues/10149 rev=1eb37527a87f */}
 {/* release-draft: tag=v3.61.21 issue=10137 url=https://git.mobillionlabs.com/quizprompt/newquiz/-/issues/10137 rev=b3ea3fca32e7 */}
+{/* release-update: issue=10149 summary="Adds module access and division-based visibility rules for SmartPath modules." */}
 {/* release-update: issue=10137 summary="Adds the quiz review and release behavior that now applies to module quizzes before SmartPaths can copy them." */}
 
 > **At a glance** - Change a module's segments, then update the SmartPaths that use it from the module page.
@@ -36,6 +38,8 @@ Use this when a module is already part of a SmartPath. Learners who are still ta
 Updating is optional. A SmartPath that you do not update keeps working with its current version of the module.
 
 Use this when you also want quiz changes in a module to go through the quiz review and release lifecycle before they are copied into SmartPaths. If a quiz in the module is still in draft or review, you cannot add the module to a SmartPath or update SmartPaths from the module until that quiz is released.
+
+Use this when you need to control who can see and edit a module. Editors can work only with modules in their own division, and a module can also be shared with all editors in the division or limited to selected editors.
 
 ## How to change a module and update its SmartPaths
 
@@ -85,6 +89,8 @@ The update runs in the background, so you can leave the page and come back. When
 
 ![Every SmartPath now has the latest version of the module](/img/helpscout/authored/how-to-add-remove-segments-in-module-added-to-smartpath-panel-latest-version.png)
 
+The module list shows a badge for each module that tells you whether it is shared with everyone, limited to selected editors, or private to the creator.
+
 ## How to update a single SmartPath from its own page
 
 You can also update one SmartPath without opening the module. When one of its modules has changed, a notice appears at the top of the SmartPath page. It sums up what an update would do. The SmartPath name is also marked **Earlier version**. Click **Review update**, check the confirmation and click **Update SmartPath**. The notice goes away once the SmartPath has the latest version.
@@ -93,12 +99,16 @@ Some SmartPaths cannot be updated, for example archived ones. For these, the not
 
 ![The notice on a SmartPath page whose modules have changed, with the Review update button](/img/helpscout/authored/how-to-add-remove-segments-in-module-added-to-smartpath-review-update-notice.png)
 
+If a module is limited to selected editors, only those editors can add it to a SmartPath or update SmartPaths from that module.
+
 ## Who can update a SmartPath
 
 - Editors can update the SmartPaths they own.
 - Users whose permission set includes **Enable Sync** for SmartPaths can update any SmartPath they can open.
 
 If you cannot update a SmartPath, its row on the module page shows who owns it.
+
+Only the person who created a module can delete it.
 
 ## How to see who changed a module or updated a SmartPath
 
@@ -149,3 +159,10 @@ These changes are not applied by an update:
 - Releasing a module quiz does not assign it to anyone.
 - A module quiz duplicated from a released library quiz starts released.
 - Form templates are not included yet.
+
+- Editors can open, edit, and add only the SmartPath modules that belong to their own division.
+- A module can be shared with all editors in a division or limited to selected editors from the module's access settings.
+- Existing modules stay available to all editors in their division.
+- Organization admins and global editors of the division can always access the module.
+- SmartPaths that already use a module are not affected by access changes.
+- Items inside a limited module can still be edited from their own pages.
