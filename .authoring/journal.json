@@ -455,8 +455,8 @@
     },
     "data/redirects.json": {
       "action": "upsert",
-      "ts": 1797490390520,
-      "seq": 18,
+      "ts": 1797572037985,
+      "seq": 3,
       "author": null
     },
     "docs/reports-and-analytics/understanding-dashboards-and-reports.md": {
@@ -541,6 +541,18 @@
       "action": "delete",
       "ts": 1797490390511,
       "seq": 17,
+      "author": "manaswini.v@smartwinnr.com"
+    },
+    "docs/modules/quiz/assign-and-schedule/understanding-automatic-reassignment-in-quizzes.md": {
+      "action": "upsert",
+      "ts": 1797572037978,
+      "seq": 1,
+      "author": "manaswini.v@smartwinnr.com"
+    },
+    "docs/modules/quiz/faqs-and-troubleshooting/understanding-automatic-reassignment-in-quizzes.md": {
+      "action": "delete",
+      "ts": 1797572037978,
+      "seq": 2,
       "author": "manaswini.v@smartwinnr.com"
     }
   }

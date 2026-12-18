@@ -2116,6 +2116,10 @@
     {
       "from": "/modules/field-coaching/create-and-manage/how-to-add-competencies-for-field-coaching",
       "to": "/modules/field-coaching/settings-and-permissions/how-to-add-competencies-for-field-coaching"
+    },
+    {
+      "from": "/modules/quiz/faqs-and-troubleshooting/understanding-automatic-reassignment-in-quizzes",
+      "to": "/modules/quiz/assign-and-schedule/understanding-automatic-reassignment-in-quizzes"
     }
   ]
 }
