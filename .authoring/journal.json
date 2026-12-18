@@ -467,8 +467,8 @@
     },
     "docs/modules/field-coaching/reports-and-analytics/how-to-download-the-field-coaching-completion-report.md": {
       "action": "upsert",
-      "ts": 1797323374785,
-      "seq": 2,
+      "ts": 1797585032250,
+      "seq": 4,
       "author": "release-pipeline@smartwinnr.com"
     },
     "docs/reference/help-support/understanding-user-roles-in-smartwinnr.md": {

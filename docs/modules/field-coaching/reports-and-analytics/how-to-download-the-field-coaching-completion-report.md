@@ -5,7 +5,7 @@ description: "This article shows you how to download various field coaching comp
 slug: download-field-coaching-completion-report
 sidebar_position: 20
 last_update:
-  date: 2026-12-15
+  date: 2026-12-18
   author: release-pipeline@smartwinnr.com
 customProps:
   owner: jazz.k@smartwinnr.com
@@ -13,8 +13,10 @@ customProps:
 draft: true
 tags: ["field-coaching"]
 ---
+{/* release-draft: tag=v3.61.23 issue=10150 url=https://git.mobillionlabs.com/quizprompt/newquiz/-/issues/10150 rev=90166755d714 */}
 {/* release-draft: tag=v3.61.15 issue=10115 url=https://git.mobillionlabs.com/quizprompt/newquiz/-/issues/10115 rev=9a0f5c4bc5fe */}
 {/* release-draft: tag=v3.60.32 issue=9925 url=https://git.mobillionlabs.com/quizprompt/newquiz/-/issues/9925 rev=4bba447fb75f */}
+{/* release-update: issue=10150 summary="Adds a note that the Field Coaching completion report keeps managers unique and consistently ordered across pages." */}
 {/* release-update: issue=10115 summary="Adds a note that field coaching report downloads skip coaching assignments with missing coach or coachee IDs instead of failing." */}
 
 > **At a glance** - Learn how to download different types of field coaching completion reports for analysis and tracking.
@@ -99,3 +101,6 @@ Click on the **Download Report** to download the report with these details.
 - Keep an eye on the sticky notes for updates on report generation status.
 
 - Report downloads handle coaching assignments with missing coach or coachee IDs by skipping those entries instead of stopping the download.
+
+- When the completion report spans multiple pages, each manager appears once across the report pages.
+- The manager list stays in a consistent order as you move between pages.
