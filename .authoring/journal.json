@@ -491,8 +491,8 @@
     },
     "docs/modules/forms/create-and-manage/understanding-form-version-history.md": {
       "action": "upsert",
-      "ts": 1797401481752,
-      "seq": 8,
+      "ts": 1797653887442,
+      "seq": 7,
       "author": "release-pipeline@smartwinnr.com"
     },
     "docs/modules/authoringtools/create-and-manage/what-is-quiz-version-history.md": {
@@ -559,6 +559,18 @@
       "action": "upsert",
       "ts": 1797585041692,
       "seq": 6,
+      "author": "release-pipeline@smartwinnr.com"
+    },
+    "docs/modules/field-coaching/create-and-manage/how-to-manage-tags-and-resource-tags-in-field-coaching.md": {
+      "action": "upsert",
+      "ts": 1797653891579,
+      "seq": 8,
+      "author": "release-pipeline@smartwinnr.com"
+    },
+    "docs/modules/video-coaching/create-and-manage/how-to-configure-survey-and-smartfeed-lifecycle-stages.md": {
+      "action": "upsert",
+      "ts": 1797653896288,
+      "seq": 9,
       "author": "release-pipeline@smartwinnr.com"
     }
   }
