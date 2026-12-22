@@ -590,6 +590,12 @@
       "ts": 1797921763107,
       "seq": 12,
       "author": "release-pipeline@smartwinnr.com"
+    },
+    "docs/modules/forms/create-and-manage/how-to-add-resource-tags-to-surveys-smartpath-modules-questions-and-forms.md": {
+      "action": "upsert",
+      "ts": 1797927867520,
+      "seq": 13,
+      "author": "release-pipeline@smartwinnr.com"
     }
   }
 }
