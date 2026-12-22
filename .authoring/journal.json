@@ -578,6 +578,12 @@
       "ts": 1797675865134,
       "seq": 10,
       "author": "release-pipeline@smartwinnr.com"
+    },
+    "docs/modules/content-center/features/what-is-contents-by-tags-search-and-smartfeed-status-filtering.md": {
+      "action": "upsert",
+      "ts": 1797921755877,
+      "seq": 11,
+      "author": "release-pipeline@smartwinnr.com"
     }
   }
 }
