@@ -584,6 +584,12 @@
       "ts": 1797921755877,
       "seq": 11,
       "author": "release-pipeline@smartwinnr.com"
+    },
+    "docs/modules/quiz/features/what-is-quiz-search.md": {
+      "action": "upsert",
+      "ts": 1797921763107,
+      "seq": 12,
+      "author": "release-pipeline@smartwinnr.com"
     }
   }
 }
