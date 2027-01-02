@@ -716,6 +716,12 @@
       "ts": 1798890259172,
       "seq": 2,
       "author": "aswani.tk@smartwinnr.com"
+    },
+    "static/img/helpscout/authored/how-to-create-a-quiz-myecu757.png": {
+      "action": "upsert",
+      "ts": 1798890300331,
+      "seq": 3,
+      "author": "aswani.tk@smartwinnr.com"
     }
   }
 }
