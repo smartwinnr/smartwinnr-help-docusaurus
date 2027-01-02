@@ -722,6 +722,12 @@
       "ts": 1798890300331,
       "seq": 3,
       "author": "aswani.tk@smartwinnr.com"
+    },
+    "static/img/helpscout/authored/how-to-create-a-quiz-myecyptn.png": {
+      "action": "upsert",
+      "ts": 1798890511163,
+      "seq": 4,
+      "author": "aswani.tk@smartwinnr.com"
     }
   }
 }
