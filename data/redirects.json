@@ -2114,10 +2114,6 @@
       "to": "/modules/field-coaching/settings-and-permissions/how-to-add-competencies-for-field-coaching"
     },
     {
-      "from": "/modules/quiz/faqs-and-troubleshooting/understanding-automatic-reassignment-in-quizzes",
-      "to": "/modules/quiz/assign-and-schedule/understanding-automatic-reassignment-in-quizzes"
-    },
-    {
       "from": "/modules/field-coaching/create-and-manage/how-to-assign-users-to-field-coaching",
       "to": "/modules/field-coaching/assign-and-schedule/how-to-assign-users-to-field-coaching"
     },
@@ -2152,6 +2148,18 @@
     {
       "from": "/modules/notifications/features/bulk-custom-notifications",
       "to": "/modules/notifications/assign-and-schedule/bulk-custom-notifications"
+    },
+    {
+      "from": "/modules/quiz/assign-and-schedule/understanding-automatic-reassignment-in-quizzes",
+      "to": "/modules/quiz/faqs-and-troubleshooting/understanding-automatic-reassignment-in-quizzes"
+    },
+    {
+      "from": "/modules/ai-coaching/assign-schedule/bulk-coaching-assignment",
+      "to": "/modules/ai-coaching/assign-and-schedule/bulk-coaching-assignment"
+    },
+    {
+      "from": "/modules/ai-coaching/assign-schedule",
+      "to": "/modules/ai-coaching/assign-and-schedule"
     }
   ]
 }

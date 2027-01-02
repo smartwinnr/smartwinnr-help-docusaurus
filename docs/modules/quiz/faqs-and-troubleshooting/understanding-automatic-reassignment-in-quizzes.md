@@ -9,7 +9,7 @@ last_update:
   author: Sruthi Suresh
 customProps:
   owner: jazz.k@smartwinnr.com
-  roles: [editor, admin, orgadmin, lamadmin, superadmin]
+  roles: [user, manager, editor, admin, orgadmin, lamadmin, superadmin]
 draft: false
 tags: ["quiz"]
 ---
