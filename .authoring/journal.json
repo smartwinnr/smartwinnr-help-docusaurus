@@ -734,6 +734,12 @@
       "ts": 1798890737226,
       "seq": 5,
       "author": "aswani.tk@smartwinnr.com"
+    },
+    "static/img/helpscout/authored/how-to-create-a-quiz-myed8kbo.png": {
+      "action": "upsert",
+      "ts": 1798890970596,
+      "seq": 6,
+      "author": "aswani.tk@smartwinnr.com"
     }
   }
 }
