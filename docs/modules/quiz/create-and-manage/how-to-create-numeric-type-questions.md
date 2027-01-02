@@ -1,12 +1,12 @@
 ---
 id: how-to-create-numeric-type-questions
-title: "How to create numeric type questions"
-description: "Create a Numeric Type question by defining a correct answer and an allowable error margin for assessing precise numerical responses."
+title: "How to create Number answer questions"
+description: "Create a Number answer question by defining a correct answer and an allowable error margin for assessing precise numerical responses."
 slug: how-to-create-numeric-type-questions
-sidebar_position: 284
+sidebar_position: 999
 last_update:
-  date: 2026-06-26
-  author: Anagha Isal
+  date: 2027-01-02
+  author: Aswani TK
 customProps:
   roles: []
   privilege: quiz
@@ -14,13 +14,13 @@ tags: ["quiz"]
 draft: false
 ---
 
-> **At a glance** - Create a Numeric Type question by specifying a correct answer and an error margin that allows for variations in responses.
+> **At a glance** - Create a Number answer question by defining a correct answer and an allowable error margin. Use it when learners must answer with a precise numeric value.
 
-A **Numeric Type** question requires you to define a correct numeric answer along with an allowable **error margin**. This margin determines the range of acceptable answers that will still be considered correct.
+A **Number answer** question lets you define a correct numeric answer and an allowable **error margin**. The margin sets the range of acceptable answers that still count as correct.
 
 ## When to use this
 
-Use Numeric Type questions when you want to assess learners on exact numerical values. This is useful for:
+Use Number answer questions when you want to assess learners on exact numerical values. This works well for:
 
 - Math-related assessments.
 - Scenarios where precise measurements are required.
@@ -32,66 +32,117 @@ Use Numeric Type questions when you want to assess learners on exact numerical v
 
 Go to **EDITOR > LEARNING AND KNOWLEDGE > Questions and Quizzes > Question Bank**.
 
-### 2. Add a New Question
+### 2. Add a new question
 
-Click on the **'Add New Question'** button at the top right corner.
+Click **'Add question'** in the top-right corner.
 
-![Add New Question button](/img/helpscout/authored/how-to-create-numeric-type-questions-mquula2g.png)
+![Adding a new question](/img/helpscout/authored/how-to-create-numeric-type-questions-mye2wvvm.png)
 
-### 3. Select Question Type
+### 3. Select the question template
 
-On the **'Create new Question'** page, select the **'Question Type'** as **‘Numeric’**.
+On the **'Add Question'** page, select **‘Numeric answer’** as the Question Template.
 
-![Select Numeric question type](/img/helpscout/authored/how-to-create-numeric-type-questions-mquuomq3.png)
+![number answer template](/img/helpscout/authored/how-to-create-numeric-type-questions-mycwej0j.png)
 
-### 4. Enter the Question
+In the Question Template, you have four question steps to fill in.
 
-Type your question in the **‘Question’** field.
+### 4. Fill in the basics
 
-![Enter your question in the ‘Question’ field.](/img/helpscout/editors/how-to-create-numeric-type-questions-2.jpg)
+Here you can fill in all the basic details, like Business Unit, Use as, Question tags, and Resource tags.
 
-### 5. Define the Correct Answer
+![basic settings](/img/helpscout/authored/how-to-create-numeric-type-questions-mycwfpfx.png)
 
-In the answer options section, provide the correct numeric value and specify the **Error Margin**. For example, if the correct answer is 50 and the error margin is 1, responses between 49 and 51 will be considered correct.
+**Business Unit:** Editors in this business unit can find this question and add it to quizzes. It cannot be changed after the question is created.
 
-### 6. Set the Grade Percentage
+**Use as:** The question can be used as both a quiz question or a live poll question. A live poll question needs no correct answer. A quiz question needs at least one.
 
-Define the **Grade** percentage for that range. For instance, setting a grade of 100 will award full points for responses within the error margin.
+**Question tags:** In SmartWinnr, every question requires at least one category and tag. Categories are predefined by your administrator. You can select one or more category-tag combinations that best define a question.
 
-![Define the Grade percentage](/img/helpscout/editors/how-to-create-numeric-type-questions-3.png)
+**Resource tags:** Extra details your organization records for each question, used to find it in the Question Bank.
 
-### 7. Specify Maximum Points
+Click **"Next: Question and answers"** to go to the next section, or click **"Question and answers"** from the options in the left-hand section.
 
-Enter the maximum points that can be awarded for the question in the **“Points”** field.
+### 5. Add the question and answers
 
-![Specify maximum points](/img/helpscout/authored/how-to-create-numeric-type-questions-mquvakav.png)
+![adding question](/img/helpscout/authored/how-to-create-numeric-type-questions-mycwoz0e.png)
 
-### 8. Add Feedback (Optional)
+Enter your question in the **‘Question’** field.
 
-Use **‘Correct Answer Feedback’** if you want to add additional information to a question.  (Optional). This will be available to the learner once they complete the quiz and review the answers for the question.
+**Add Translation:** You can create the question in a different language. By default, the question is created in English. If you want to make the question in another language as well, add the language by clicking **"Add Translation"** in the top-right corner of this section. It opens the following popup:
 
-![Add Correct Answer Feedback](/img/helpscout/editors/how-to-create-a-missing-words-question-8.png)
+![adding traslations](/img/helpscout/authored/understanding-fill-in-the-blank-questions-myb9kszt.png)
 
-### 9. Add Reviewer Notes (Optional)
+Choose the language you want to add the translations to, and add the translations in the corresponding question text area.
 
-Include any additional feedback for other editors or trainers in the **Reviewer Notes** section.
+![defining answer options](/img/helpscout/authored/how-to-create-numeric-type-questions-mycwndlo.png)
 
-![Add Reviewer Notes](/img/helpscout/editors/how-to-create-a-missing-words-question-9.png)
+**Number:** Enter the appropriate options for the question in the **‘options’** fields. Click **"Add answer"** to add more options.
 
-### 10. Assign Categories
+**Allowed Margin:** Provide the correct numeric value and specify the Error Margin. For example, if the correct answer is 50 and the error margin is 1, responses between 49 and 51 are considered correct.
 
-Assign at least one category to the question. Categories are predefined by your administrator, and you can select multiple categories if applicable.
+**Score (% of points):** Define the score percentage for that range. For instance, setting a grade of 100 awards full points for responses within the error margin.
 
-![Assign Categories](/img/helpscout/editors/how-to-create-a-drag-and-drop-into-text-question-4.png)
+**Feedback for this (optional):** This is the feedback or justification for the given answer option.
 
-### 11. Save the Question
+Click **"Next: Scoring"** to move to the next page, or click **“Scoring”** from the options in the left-hand section.
 
-Once all details are filled in, click on the **'Save New Question'** button to save your question.
+### 6. Set the scoring
 
-### Tips
+![scoring page](/img/helpscout/authored/how-to-create-numeric-type-questions-myczcwms.png)
 
-- To avoid hidden characters when copying from Microsoft Word, paste your text into Notepad first, then copy it into SmartWinnr.
-- Use various content elements like videos, images, hyperlinks, and audio to enhance your questions.
+**Points:** Add the total score for the question here.
+
+**Score each answer:**
+
+1. When on: Each option carries its own score, from 0 to 100 percent of the points. When a user selects an option, the system awards the corresponding percentage of the total points for that question, even if the selected answer is not the fully correct answer.
+
+2. When off: Only the correct answer earns points.
+
+For example, the section below shows where you add the score percentage for each answer option. Users get a score for their selected option if **Score each answer** is enabled.
+
+![score for each answer](/img/helpscout/authored/how-to-create-numeric-type-questions-myczgxq6.png)
+
+Click **"Next:Feedback"** to move to the next section, or click **“Feedback”** from the options in the left-hand section.
+
+### 7. Add feedback
+
+![feedback](/img/helpscout/authored/how-to-create-numeric-type-questions-myczkwgi.png)
+
+**When the answer is correct** appears to users who answer the question correctly.
+
+**Notes for reviewers** appear when reviewers check or score answers. Learners also see them on the review page after they finish the quiz.
+
+Once you have filled in the required details of the question, click **'SAVE'** to save the question.
+
+## Things to know
+
+### Note on copying questions from Microsoft Word
+
+Microsoft Word adds certain hidden characters and markups to every document. If you directly copy text from a Word document, these hidden artifacts can create problems, especially on mobile devices. To avoid this issue, if you are copying any question from a Word document, follow these steps:
+
+1. Copy the text from the Word document into Notepad. This removes all hidden markups.
+2. Then copy the text from Notepad into SmartWinnr → Question box.
+
+## Question content
+
+Questions can include plain text, videos, images, hyperlinks, and audio to improve clarity, engagement, and learning effectiveness. The following are the different content options available for questions:
+
+- **Text** - If it's just a text question, you can simply write it in the box.
+- **Videos** - You can pose a question through a video as well. Choose videos of products, product demonstrations, customer feedback, or customer stories, and ask questions based on them. Click the video icon. You can add your own videos to the question or videos from YouTube, Box, and Brainshark.
+
+  [Learn how to add different videos to a question](/modules/quiz/features/how-to-add-a-video-to-a-question)
+
+- **Images** - Images or pictures can be sent with a question by clicking the image icon. Then click **'Choose File'** to select the required files from the computer.
+
+  [Learn how to add an image to the question](/modules/quiz/features/how-to-add-an-image-to-the-question)
+
+- **Links** - You can also insert a link with the question by clicking the links icon.
+
+  [Learn how to embed a link into the question](/modules/quiz/features/how-to-embed-a-link-into-the-question)
+
+- **Audio** - You can also send an audio file with the question by clicking the Audio icon.
+
+  [Learn how to embed an audio file into a question](/modules/quiz/features/how-to-add-an-audio-file-to-a-question)
 
 ## How Learners See the Question
 

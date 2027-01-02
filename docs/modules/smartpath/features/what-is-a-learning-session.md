@@ -5,8 +5,8 @@ description: "Learn how Learning Sessions add instructor-led training to a Smart
 slug: what-is-a-learning-session
 sidebar_position: 318
 last_update:
-  date: 2026-09-12
-  author: Manaswini V
+  date: 2027-01-02
+  author: Sruthi Suresh
 customProps:
   owner: jazz.k@smartwinnr.com
   roles: [editor, admin, orgadmin, lamadmin, superadmin]
@@ -15,7 +15,6 @@ draft: false
 ---
 
 > **At a glance** - A **Learning Session** is a scheduled, instructor-led segment within a **SmartPath module**. It allows learners to attend structured training either in person or online. SmartWinnr supports **Classroom Sessions** and **Virtual Sessions**, with session details configured as part of the SmartPath batch.
-
 
 Learning Sessions can include an instructor, scheduled start and end times, and either a physical location or a virtual meeting link. If enabled, learners can also receive a calendar invitation for the scheduled session.
 

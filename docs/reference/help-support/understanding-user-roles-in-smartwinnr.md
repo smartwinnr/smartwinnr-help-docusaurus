@@ -5,7 +5,7 @@ description: "User roles in SmartWinnr define what each person can access and pe
 slug: understanding-user-roles-in-smartwinnr
 sidebar_position: 57
 last_update:
-  date: 2026-09-02
+  date: 2026-12-15
   author: Manaswini V
 customProps:
   roles: [user, manager, editor, admin, orgadmin, lamadmin, superadmin]
@@ -25,6 +25,8 @@ Use this when you want to:
 - Learn how team access works together with user roles to control what users can see and access in SmartWinnr.
 - Change or update a user's role in the platform.
 
+
+Managers and Users can access their role through **web.smartwinnr.com**.
 
 ### 1. User (Learner) Role
 
@@ -56,8 +58,7 @@ This role is designed for learners who participate in training and track their o
 
 
 ### 2. Understand the Manager Role
-The **Manager** role is designed for users who oversee the performance and development of employees or end users. Managers can access their role through **web.smartwinnr.com**.
-
+The **Manager** role is designed for users who oversee the performance and development of employees or end users. 
 Managers can:
 - View and track the learning progress and performance of their assigned team members.
 - Coach team members by providing scores, feedback, and guidance through **Coaching** and **Field Coaching**.
@@ -68,7 +69,7 @@ Managers can:
 This role helps managers monitor team performance, provide continuous feedback, and support employee development within their assigned teams.
 
 ### 3. Understand the Editor Role
-The **Editor** role is designed for users who create and manage learning content and activities. Editors can build, update, and organize training content without managing users or platform settings.
+The **Editor** role is for users who create, manage, organize, and assign learning content and activities.
 
 Editors can:
 - Create and manage quizzes, surveys, **SmartFeeds**, coaching activities, forms, competitions, and learning programs.
@@ -79,16 +80,15 @@ Editors can:
 **Editor Access Permissions:** Editors can grant access to specific tasks they create—such as quizzes, surveys, **SmartFeeds**, competitions, coaching activities, and forms—to other editors. This access permission is available only between editors.
 
 ### 4. Understand the Admin Role
-The **Admin** role provides the highest level of access and is responsible for managing the platform, users, content, and organizational settings.
+The **Admin** role provides the highest level of access and is responsible for managing the overall SmartWinnr platform.
 
 Admins can:
+
 - Configure platform settings based on organizational requirements.
-- Create, update, and delete user accounts.
-- Assign and manage user roles, teams, and business units.
-- Create and manage learning activities, coaching programs, quizzes, surveys, **SmartFeeds**, forms, and competitions.
+- Create and manage Divisions, Sub divisions, user accounts, roles, teams, and business units.
 - Access organizational reports and analytics to monitor usage, performance, and learner progress.
 
-This role is responsible for managing the overall setup and administration of SmartWinnr and ensuring users have the appropriate access and resources they need.
+Admins make sure the platform works properly and users have what they need.
 
 ### 5. How Roles Work with Team Scope
 In SmartWinnr, roles and team scope work together to control user access. A role defines the features and actions a user can perform, while team scope defines which teams, users, or content that user can access.

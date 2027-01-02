@@ -7,8 +7,8 @@ description: >-
 slug: how-to-create-a-module-for-smartpath
 sidebar_position: 76
 last_update:
-  date: 2026-07-17
-  author: Charan
+  date: 2027-01-02
+  author: Sakshi Pathak
 source:
   helpscout_id: 5fd6f70a23119734ee37f088
   helpscout_url: >-
@@ -29,17 +29,19 @@ To build a structured learning experience within a SmartPath, you first create t
 
 Depending on your organization's configuration, a segment can be any of:
 
-* **Quiz**
 * **SmartFeed** (content)
-* **Coaching** (video coaching)
+* **Quiz**
+* **Video coaching**
 * **Survey**
+* **Trainer feedback**, **Manager feedback**, and **Self feedback** (when enabled for your organization)
 * **Form**
-* **SCORM**
-* **xAPI**
-* **Learning Session** (classroom or virtual)
-* **Action Item**
+* **SCORM course**
+* **xAPI course**
+* **Learning session** (classroom or virtual)
+* **Action item**
 * **Assignment**
-* **Trainer / Manager / Self Feedback** (when enabled for your organization)
+* **Attestation**
+
 
 SmartFeed, Quiz, and Assignment are always available; the rest appear based on the modules licensed for your organization.
 
@@ -47,92 +49,110 @@ SmartFeed, Quiz, and Assignment are always available; the rest appear based on t
 
 ### 1. Create the module
 
-Go to **EDITOR > LEARNING AND KNOWLEDGE > SmartPaths > View All Modules**. This displays all modules created within your business unit.
+Go to **EDITOR > LEARNING AND KNOWLEDGE > SmartPath > View All Modules**. This displays all modules created within your business unit.
 
-![This will display the list of all modules that have been created within your business unit.](/img/helpscout/editors/how-to-create-a-module-for-smartpath-1.png)
+![This will display the list of all modules that have been created within your business unit.](/img/helpscout/authored/how-to-create-a-module-for-smartpath-mycqib82.png)
 
-Click **Create Module** at the top right of the page.
+Click **Create module** at the top right of the page. The **Basics** step opens.
 
-![Create module form](/img/helpscout/editors/how-to-create-a-module-for-smartpath-2.png)
+![Basics step of a new module, showing the title, description, code, business unit, tags, cover image, and background color](/img/helpscout/authored/how-to-create-a-module-for-smartpath-mycrexim.png)
 
 Enter the module details:
 
-* **Business Unit:** Choose the business unit the module belongs to. (The label of this field can vary by organization.)
-* **Module Title:** Give a clear, descriptive title. Required.
-* **Module Code:** A code that helps you identify the module. Required; only letters, numbers, hyphens, and underscores are allowed.
-* **Description:** Summarize what the module covers.
+* **Title:** Give a clear, descriptive title. Required.
+* **Description:** Summarize what the module covers. Learners see the title and description on the module card in each SmartPath that uses it.
+* **Code:** Enter a short code, unique in your organization, to tell modules apart in lists and reports. Required; only letters, numbers, hyphens, and underscores are allowed.
+* **Business Unit:** Choose the business unit the module belongs to. Required. Editors in this business unit can find the module and add it to their SmartPaths. (The label of this field can vary by organization.)
+* **Tags:** Choose tags that help you find the module in lists. Optional.
 
-Optionally, customize the module card's **Cover Image** and **Color**. Then click **Save Module** to move to the segments step.
+Optionally, customize the module card and add a translation:
+
+* **Cover image:** Click **Change cover** to change the image. It appears on the module card in the SmartPath timeline and in the app.
+* **Background color:** Choose the color that fills the module card around the cover image in the app. A new module gets a random color.
+* **Add Translation:** Click this button to add the module details in another language.
+
+Click **Save** at the top right. Then select **Segments** under **MODULE STEPS** on the left.
 
 ### 2. Add segments to the module
 
-Click **Add Segment** at the top right.
+In the **Segments** step, click **Add segment** at the top right. If you opened a saved module from the module list, click **Edit** first.
 
-![To create a segment in the module, click Add Segment at the top right.](/img/helpscout/editors/how-to-create-a-module-for-smartpath-3.png)
+![Segments step of the Company Overview module, with the Add segment button at the top right](/img/helpscout/authored/how-to-create-a-module-for-smartpath-myctb2sn.png)
 
-On the segment page:
+In the **Add a segment** window, choose the segment type, then click **Continue**. This example uses **SmartFeed**.
 
-1. Choose the **segment type**.
-2. Enter a **name** for the segment.
-3. Set the points under **Point Distribution** (for example, points on completion). Point Distribution is not shown for SCORM, xAPI, Action Item, and Trainer/Manager/Self Feedback segments.
-4. Click **Create**.
+![Add a segment window with SmartFeed selected](/img/helpscout/authored/how-to-create-a-module-for-smartpath-myctb47b.png)
 
-![Segment creation page - choose type, name, points, then click Create.](/img/helpscout/editors/how-to-create-a-module-for-smartpath-4.png)
+Next, choose whether to copy existing content or create new content. To copy existing content, see step 3.
 
-The next page collects the details specific to the segment type you chose. See:
+To build new content, select **Create new** and open the editor. When you save in the editor, the segment is added to the module. For **SCORM course**, **xAPI course**, **Learning session**, **Assignment**, and **Attestation**, the editor opens as soon as you click **Continue**.
 
-* [How to create a SmartFeed](../../smartfeed/create-and-manage/how-to-create-a-smartfeed.md)
-* [How to create a Quiz](../../quiz/create-and-manage/how-to-create-a-manual-quiz.md)
-* [How to create a Survey](../../survey/create-and-manage/how-to-create-a-survey.md)
-* [How to create a Video Coaching](../../video-coaching/assign-and-schedule/how-to-create-a-video-coaching-assignment.md)
-* [How to add a Learning Session](./how-to-add-learning-sessions-in-smartpath-module.md)
-* [How to create an Action Item](./how-to-create-an-action-item-in-the-smartpath.md)
-* [How to create an Assignment](./how-to-create-assignment-in-smartpath.md)
+Each editor collects the details specific to that segment type. See:
+
+* [How to create a SmartFeed](/modules/smartfeed/create-and-manage/how-to-create-a-smartfeed)
+* [How to create a Quiz](/modules/quiz/create-and-manage/how-to-create-a-manual-quiz)
+* [How to create a Survey](/modules/survey/create-and-manage/how-to-create-a-survey)
+* [How to create a Video Coaching](/modules/video-coaching/assign-and-schedule/how-to-create-a-video-coaching-assignment)
+* [How to add a Learning Session](/modules/smartpath/create-and-manage/how-to-add-learning-sessions-in-smartpath-module)
+* [How to create an Action Item](/modules/smartpath/create-and-manage/how-to-create-an-action-item-in-the-smartpath)
+* [How to create an Assignment](/modules/smartpath/create-and-manage/how-to-create-assignment-in-smartpath)
 
 ### 3. Reuse existing content as a segment (optional)
 
-Instead of creating content from scratch, reuse something that already exists. After choosing the segment type, the page lists existing items (quizzes, SmartFeeds, surveys, and so on) - click the button next to the item you want to bring into the module.
+Instead of creating content from scratch, reuse something that already exists. Select **Copy an existing SmartFeed**, then click **Continue**. The name of this option matches the segment type you chose.
 
-![Alternatively, you can reuse an existing segment by clicking the button next to the required item.](/img/helpscout/editors/how-to-create-a-module-for-smartpath-5.png)
+![Add SmartFeed window with Copy an existing SmartFeed selected](/img/helpscout/authored/how-to-create-a-module-for-smartpath-myctb52j.png)
 
-A confirmation pop-up appears:
+The window lists your newest items. Select the one you want, or search for it by title. Then check the details of the copy:
 
-![It will open the following pop-up asking you to confirm if you would like to duplicate the segment.](/img/helpscout/editors/how-to-create-a-module-for-smartpath-6.png)
+* **Title of the copy:** Enter the name for the segment.
+* **Points: On Completion:** Set the points for completing the segment.
+* **Duration in minutes:** Set how long the segment takes.
 
-Confirm, and a copy of the content is added to the module as a new segment.
+The points fields can vary by segment type.
 
-![It will get displayed in a module as shown in the screenshot below.](/img/helpscout/editors/how-to-create-a-module-for-smartpath-7.png)
+![Copy an existing SmartFeed window, with Product Knowledge Update selected and the title, points, and duration fields below](/img/helpscout/authored/how-to-create-a-module-for-smartpath-myctb61f.png)
+
+Click **Add the copy**. The copy is added to the end of the module as a new segment. Changing it later does not change the original.
+
+![Segments step showing the new Product Knowledge Update segment at the end of the module](/img/helpscout/authored/how-to-create-a-module-for-smartpath-myctb6xk.png)
 
 ### 4. Reorder segments
 
-Add as many segments as you need, then arrange them. Click **Reorder Segments** at the top right, drag segments into the order you want, and click **Done**.
+Add as many segments as you need, then arrange them. Drag a segment by the handle on its left and drop it where you want it. The new order is saved automatically.
 
-![Click on the Reorder Segments button at the top right corner to re-order the segments in modules.](/img/helpscout/editors/how-to-create-a-module-for-smartpath-8.png)
+![Segments step with the drag handle highlighted on the left of a segment](/img/helpscout/authored/how-to-create-a-module-for-smartpath-myctu355.png)
 
-### 5. Manage Rules - control access to segments
+If your segments have unlock rules, check them after you reorder. A rule can wait only on a segment that comes earlier in the module.
 
-You can gate each segment behind **access rules**: a day, a completed prerequisite, or a score threshold. Completion and score rules apply from the second segment onwards.
+### 5. Unlock rules - control access to segments
 
-Click **Manage Rules** beside the segment:
+You can control when each segment opens with **unlock rules**. A segment can open after learners complete an earlier segment, after they reach a score, or some days after enrollment. The first segment can only open some days after enrollment, because no segment comes before it.
 
-![To apply rules, click on the Manage Rules button that is beside each segment.](/img/helpscout/editors/how-to-create-a-module-for-smartpath-9.png)
+Open the menu on the right of the segment, then click **Unlock rules**.
 
-The rules pop-up opens:
+![Segment menu showing Open the editor, Unlock rules, and Remove segment](/img/helpscout/authored/how-to-create-a-module-for-smartpath-myctu46m.png)
 
-![It opens the following pop-up.](/img/helpscout/editors/how-to-create-a-module-for-smartpath-10.png)
+In the **Unlock rules** window, click **Add a rule**. Then choose the type of rule:
 
-* **By Day:** Select a day and time from which the segment becomes accessible. Day 0 is the first day of each batch. Click **Add Rule** to apply.
+* **After completing:** Select an earlier segment. Learners can open this segment only after they complete the selected one.
 
-![By Day rule](/img/helpscout/editors/how-to-create-a-module-for-smartpath-11.png)
+![Unlock rules window with an After completing rule](/img/helpscout/authored/how-to-create-a-module-for-smartpath-myctu568.png)
 
-* **On Completion:** Select a prerequisite segment. Learners access this segment only after completing the selected one. Click **Add Rule** to apply.
+* **After scoring:** Select an earlier segment. Then set the **Score** to **above**, **exactly**, or **below**, and enter a percentage. For example, open this segment only when the quiz score is above 85%.
 
-![On Completion rule](/img/helpscout/editors/how-to-create-a-module-for-smartpath-12.png)
+![Unlock rules window with an After scoring rule set to above 85%](/img/helpscout/authored/how-to-create-a-module-for-smartpath-myctu67y.png)
 
-* **By Score:** Select a segment, a **Score**, and a **Comparator** (**Less than**, **Greater than**, **Equal to**). Learners must meet the threshold on that segment to unlock this one. For example: unlock only when the previous segment's score is greater than or equal to 85.
+* **Some days after enrollment:** Enter the number of days after enrollment, and the hour and minute when the segment opens. The hour uses the 24-hour format.
 
-![By Score rule](/img/helpscout/editors/how-to-create-a-module-for-smartpath-13.png)
+![Unlock rules window with a Some days after enrollment rule set to 1 day at 9:30](/img/helpscout/authored/how-to-create-a-module-for-smartpath-myctu807.png)
 
-Click **Done** when you finish adding rules.
+To combine rules, click **Add a rule** again and choose **And** or **Or**. To remove a rule, click the **X** beside it.
 
-Your module is now ready to be added to a SmartPath - see [How to create a SmartPath](./how-to-create-a-smartpath.md).
+Click **Save rules** when you finish. The rule then appears on the segment.
+
+![Segments step showing a segment that opens when Company Overview Quiz is completed](/img/helpscout/authored/how-to-create-a-module-for-smartpath-myctu8yh.png)
+
+A SmartPath that adds this module starts with these rules. You can change them for that SmartPath in its **Path** step.
+
+Your module is now ready to be added to a SmartPath - see [How to create a SmartPath](./how-to-create-a-smartpath.md) 

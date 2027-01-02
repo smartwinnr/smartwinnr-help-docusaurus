@@ -5,8 +5,8 @@ description: Follow the steps below to create and publish a SmartFeed in SmartWi
 slug: how-to-create-a-smartfeed
 sidebar_position: 27
 last_update:
-  date: 2026-07-31
-  author: HelpScout Migration
+  date: 2026-12-31
+  author: Sandeep Bhuthagaddala
 source:
   helpscout_id: 5fd10365db2fa3720c7d7a2f
   helpscout_url: 'https://help.smartwinnr.com/article/27-how-to-create-a-smartfeed'
@@ -22,131 +22,77 @@ Follow the steps below to create and publish a SmartFeed in SmartWinnr.
 * Log in to the **SmartWinnr Admin Portal**.
 * Navigate to **EDITOR > LEARNING AND KNOWLEDGE > SmartFeeds > View All SmartFeeds**.
 
-It will open the following page:
 
-![It will open the following page:](/img/helpscout/editors/how-to-create-a-smartfeed-1.png)
+### How to Create a SmartFeed
 
-"My SmartFeed" tab: Shows the list of SmartFeeds that are created by you. "Other SmartFeed" tab: Shows the list of SmartFeeds created by other editors to which you have access permission.
+SmartFeeds let you share posts, slides and recordings with learners in their feed in the SmartWinnr app.
 
-In order to create a new SmartFeed, click on the **'Add New SmartFeed'** button on the _top right-hand_ corner of the page.
 
-You will see the **'Create SmartFeed'** screen:
+The SmartFeeds page opens and shows the list of SmartFeeds.
 
-![You will see the 'Create SmartFeed' screen:](/img/helpscout/editors/how-to-create-a-smartfeed-2.png)
+![SmartFeed view](/img/helpscout/authored/how-to-create-a-smartfeed-my8ld794.jpg)
+Find an existing SmartFeed
 
-## Content-Type
+Use the search bar and filters to find a SmartFeed.
 
-SmartWinnr allows you to create SmartFeeds with various types of content like images, videos, audios, PDF, and Powerpoint presentations.
+**Search bar:** Search for a particular SmartFeed.
 
-* If you would like to create SmartFeeds with plain text, images, audios, PDF, or reference to any external links, you can choose the content type as '**SmartFeed'**.
+**Created by:** Choose whose SmartFeeds you want to see:
 
-![SmartWinnr allows you to create SmartFeeds with various types of content like images, videos, audios, PDF, and Powerpoint presentations.](/img/helpscout/editors/how-to-create-a-smartfeed-3.png)
+**Created by me:** SmartFeeds that you created.
 
-* If you would like to send a Powerpoint presentation as a SmartFeed, you can choose the content type as '**Presentation'**.
+**Created by others:** SmartFeeds created by other editors that you have permission to access.
 
-![create smartfeed](/img/helpscout/editors/how-to-create-a-smartfeed-4.png)
+**All:** SmartFeeds created by you and by other editors.
 
-## Choose Language
+**Editor name:** SmartFeeds created by the editor you select.
+Tags: Select a tag or resource tag to see the SmartFeeds mapped to it.
 
-You can choose the language in which you want to send the SmartFeed, by clicking on the ‘ _Change Language_’ button on the right. English is chosen as the predefined language.
+After you click New SmartFeed, choose the type of SmartFeed to create:
 
-![You can choose the language in which you want to send the SmartFeed, by clicking on the ‘ Change Language’ button on the right. English is c](/img/helpscout/editors/how-to-create-multiple-choice-questions-13.png)
+**What trainers see when to use it**
+![Types of SmartFeeds Image](/img/helpscout/authored/how-to-create-a-smartfeed-my8n5fab.jpg)
+**Post**: A title and body with pictures, videos, audio, links and an optional PDF	News, product updates and tips
 
-You will see this list of languages only if different languages have been enabled in your organization. If you would like to send SmartFeeds in different languages, please contact your system administrator or write to [support@smartwinnr.com](mailto:support@smartwinnr.com)
+**Slides**:	Pages of a PDF, or a set of pictures from a ZIP file, to swipe through one at a time	A deck you already have, such as a sales presentation or training
 
-## SmartFeed Title
+**Recording**:	A recording of your screen with your voice, your camera, or your voice only, up to 5 minutes long	A quick walkthrough or a message in your own voice
 
-You can choose a title for the SmartFeed you are sending. This will be visible to the recipients.
+**Podcast**:	Episodes to listen to, made from the AI audio pages	A weekly briefing or product story to listen to on the go
 
-Ideally, this title should sum up what the SmartFeed is about
+**Create a Post**
 
-Add the title under the SmartFeed Title section.
+**Step 1:** Select Post
 
-![Add the title under the SmartFeed Title section.](/img/helpscout/editors/how-to-create-a-smartfeed-5.png)
+Select Post, and then click Next in the bottom right corner.
 
-## Send Simple Text
+**Step 2:** Enter the overview details
+![Overview image of POST ](/img/helpscout/authored/how-to-create-a-smartfeed-my8n6ii5.jpg)
+Enter the Title. Recipients will see it, so it should sum up what the SmartFeed is about.
+- Select the Business Unit.
+- Add a Description, if required.
 
-If the content is a simple message that you want to send, start by writing the text in the box below.
+Click Next: Post.
 
-![If the content is a simple message that you want to send, start by writing the text in the box below.](/img/helpscout/authored/how-to-create-a-smartfeed-ms8r0q2r.png)
+**Step 3:** Add the content
+![Post details to add](/img/helpscout/authored/how-to-create-a-smartfeed-my8na6iu.png)
+Write your message in the body. You can also add any of the following:
+Image, Video, Audio, External link, PDF
 
-## Send Videos
+When the content is ready, click Next: Tags and competencies.
 
-You can also send videos of products, product demonstrations, customer feedback, customer stories, and more in SmartFeed.
+**Step 4:** Add tags and competencies
 
-[Learn how to add a video to your SmartFeed.](/modules/smartfeed/create-and-manage/how-to-add-a-video-to-your-content)
+This step is optional.
 
-Following is how a SmartFeed with videos appears in the SmartWinnr app:
+Select the competencies and resource tags you want to add.
+Click Next: Settings.
 
-![Following is how a SmartFeed with videos appears in the SmartWinnr app:](/img/helpscout/authored/how-to-create-a-smartfeed-ms8rfy4t.png)
-
-## Send Pictures
-
-If you would like to add an image to your SmartFeed, [learn how to add an image to your SmartFeed.](/modules/smartfeed/create-and-manage/how-to-add-a-image-to-your-content)
-
-Following is how a SmartFeed with an image appears in the SmartWinnr app.
-
-![Following is how a SmartFeed with an image appears in the SmartWinnr app.](/img/helpscout/authored/how-to-create-a-smartfeed-ms8rhxuq.png)
-
-## Send Reference Links
-
-If you would like to add any reference to an external link in your SmartFeed, [learn how to add an external link reference in your SmartFeed.](/modules/smartfeed/create-and-manage/how-to-add-reference-to-an-external-link-to-your-content)
-
-Following is how a SmartFeed with an external link appears in the SmartWinnr app.
-
-![Following is how a SmartFeed with an external link appears in the SmartWinnr app.](/img/helpscout/authored/how-to-create-a-smartfeed-ms8rq3gu.png)
-
-## Send Audios
-
-If you would like to add an audio file to your SmartFeed, [learn how to add audio to your SmartFeed.](/modules/smartfeed/create-and-manage/how-to-add-an-audio-file-to-your-content/)
-
-Following is how a SmartFeed with audio appears in the SmartWinnr app. Click on the play button to listen to the audio file.
-
-![Following is how a SmartFeed with audio appears in the SmartWinnr app. Click on the play button to listen to the audio file.](/img/helpscout/authored/how-to-create-a-smartfeed-ms8rz4w8.png)
-
-## Send PDF Documents
-
-If you would like to add a PDF file to your SmartFeed, [learn how to add a PDF to your SmartFeed.](/modules/smartfeed/create-and-manage/how-to-attach-pdf-file-to-your-content)
-
-Following is how a SmartFeed with PDF file appears in the SmartWinnr app.
-
-![Following is how a SmartFeed with PDF file appears in the SmartWinnr app.](/img/helpscout/authored/how-to-create-a-smartfeed-ms8s21yl.png)
-
-Click on the PDF file open the PDF.
-
-![Click on the PDF file open the PDF.](/img/helpscout/editors/how-to-create-a-smartfeed-12.png)
-
-This will open the PDF file attached to the SmartFeed.
-
-## Send Powerpoint Presentations
-
-You can also add a Powerpoint presentation to your SmartFeed. [Learn how to add a PowerPoint presentation to your SmartFeed.](/modules/smartfeed/create-and-manage/how-to-add-a-powerpoint-presentation-ppt-to-smartfeed)
-
-## Settings
-
-In the **Settings** section, you can configure how a SmartFeed is delivered and shared.
-
-*
-    **Expiration**: This allows to set an expire to your SmartFeed.
-
-  * **Never**: Keeps the SmartFeed available indefinitely in the feed list for users.
-  * **Set Expiry Date**: Makes the SmartFeed expire on a specific date and time. This is useful when you share content which is relevent only to a specific time period.
-
-* **Enable Share**: Allows recipients to share the SmartFeed via **WhatsApp** or **email**.
-
-* **Show progress slider**: This will show the progress slider option in the video content. This option allows users to see how much of the video has been watched and how much remains. This makes it easier for users to track their progress and enhances the overall viewing experience.
-Also, if you dont want to allow users to skip through the video, you can uncheck this option, so that progress slider will be hidden in the videos.
-
-These options help you control the timing, visibility, and reach of your SmartFeeds effectively.
-
-![These options help you control the timing, visibility, and reach of your SmartFeeds effectively.](/img/helpscout/authored/how-to-create-a-smartfeed-ms8t8gfp.png)
-
-### Maximum File Size Limits for SmartFeed
-
-In SmartFeed, there are default size limits for media uploads to ensure optimal performance and faster loading. The maximum allowed file size for video uploads is **250 MB**, while the maximum allowed file size for image uploads is **2 MB**. Users are advised to ensure that their media files comply with these limits before uploading to avoid any upload or processing issues.
-
-## Select Categories
-
-Categorize your SmartFeed using the categories that are predefined for your business unit. Select the appropriate categories, then click **Save New SmartFeed** to complete the creation process.
-
-![Categorize your SmartFeed using the categories that are predefined for your business unit. Select the appropriate categories, then click Sav](/img/helpscout/editors/how-to-create-a-smartfeed-17.png)
+**Step 5:** Configure the settings
+![SFSettingpage](/img/helpscout/authored/how-to-create-a-smartfeed-my8nd099.jpg)
+- Expires: Choose how long the SmartFeed stays available.
+- Never: The SmartFeed stays in learners' feeds indefinitely.
+- Set Expiry Date: The SmartFeed expires on the date and time you select. Use this for content that is relevant only for a specific period.
+- Allow sharing: Lets recipients share the SmartFeed via WhatsApp or email.
+- Show progress slider: Shows a slider on videos so learners can see how much they have watched and how much remains. To prevent learners from skipping through a video, clear this option.
+Click on **Save** button to get it saved.

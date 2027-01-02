@@ -5,8 +5,8 @@ description: "Learn to create 'Fill-In-The-Blank' questions in SmartWinnr, allow
 slug: how-to-create-fill-in-the-blank-questions
 sidebar_position: 41
 last_update:
-  date: 2026-06-28
-  author: Anagha Isal
+  date: 2027-01-02
+  author: Aswani TK
 source:
   helpscout_id: 5fd4623dc868cb6df3a80fe9
   helpscout_url: >-
@@ -17,126 +17,145 @@ tags: ["quiz"]
 draft: false
 ---
 
-> **At a glance** - Fill-in-the-blank questions allow participants to provide specific text answers. This article explains how to create and configure these questions in SmartWinnr.
+> **At a glance** - Fill-in-the-blank questions let participants provide specific text answers. Use them when you want to assess recall with exact or partial text matching.
 
-**The fill-in-the-blanks question allows participants to write text answers.** Please note that the answers given by the participants need to exactly match the correct answers provided.
+Fill-in-the-blank questions let participants write text answers. The answers they give must match the correct answers you provide.
 
 ## When to use this
 
-Use this feature when you want to assess learners' knowledge by requiring them to provide specific text answers. This question type is suitable for testing recall of facts or concepts.
+Use this question type when you want to assess learners' knowledge by requiring specific text answers. It works well for testing recall of facts or concepts.
+
+- Use it when the answer must match a known term or phrase.
+- Use it when you want to score responses by exact text, partial text, or word order.
+- Use it when you want to add feedback after learners complete the quiz.
 
 **Here is how you can create a 'Fill in the Blanks' question.**
 
 ### 1. Navigate to the Question Bank
 
-Navigate to **EDITOR > LEARNING AND KNOWLEDGE > Questions and Quizzes > Question Bank.**
+Navigate to **EDITOR > LEARNING AND KNOWLEDGE > Questions and Quizzes > Question Bank**.
 
 ### 2. Add a New Question
 
-Click on the **'Add New Question'** button at the _top right corner_.
+Click the **'Add question'** button at the top right corner.
 
-![](/img/helpscout/authored/understanding-fill-in-the-blank-questions-mr0zajw4.png)
+![Adding a new question](/img/helpscout/authored/understanding-fill-in-the-blank-questions-mye2t1hm.png)
 
-### 3. Select Question Type and Scoring
+### 3. Select Question Template
 
-On the **'Create new Question'** page, select the **'Question Type'** as **‘Fill-in-the-blank’.** Also, select the scoring, whether default or partial. Use **Default Scoring** when the question has only one blank/correct answer. Use **Partial Scoring** when the question has multiple blanks/correct answers. In **Partial Scoring**, the total score is distributed equally among all correct answer options.
+On the **'Create new Question'** page, select **‘Fill in the blanks’** as the Question Template.
 
-![Select the 'Question Type' as ‘Fill-in-the-blank’. Also, select the scoring, whether default or partial.](/img/helpscout/editors/how-to-create-fill-in-the-blank-questions-1.png)
+![Selecting the template](/img/helpscout/authored/understanding-fill-in-the-blank-questions-myb6h6m1.png)
 
-### 4. Enter the Question
+In the Question Template, you have 4 question steps to fill in.
 
-Enter your question in the **‘Question’** field.
+1. **Basics**
 
-![Enter your question in the ‘Question’ field.](/img/helpscout/editors/how-to-create-fill-in-the-blank-questions-2.png)
+Here you can fill in all the basic details, like Business Unit, Question tags, and Resource tags.
 
-### 5. Provide Answers
+![Filling Basic Details](/img/helpscout/authored/understanding-fill-in-the-blank-questions-myb6q3qv.png)
 
-Enter the appropriate answers for the question in the **‘Items’** field.
+Business Unit: Editors in this business unit can find this question and add it to quizzes. It cannot be changed after the question is created.
 
-![Enter the appropriate answers for the question in the ‘Items’ field.](/img/helpscout/editors/how-to-create-fill-in-the-blank-questions-3.png)
+Question tags: In SmartWinnr, every question requires at least one category and tag. Categories are predefined by your administrator. You can select one or more category-tag combinations that best define a question.
 
-### 6. Select Match Type
+Resource tags: Extra details your organization records for each question, used to find it in the question bank.
 
-You can select the **‘Match Type’** to be either _‘Exact Match’, ‘Partial Match’, or ‘Ordered Partial Match’_.
+Click **"Next: Question and answers"** to go to the next section, or click **"Question and answers"** from the options in the left-hand section.
 
-The **Match Type** option determines how the answer provided by the quiz taker is matched with the correct answer provided for the question. There are three different match types provided for a fill-in-the-blank question:
+2. **Question and answers**
 
-* **Exact Match** - When the _Exact Match_ option is enabled for a fill-in-the-blank question, participants are awarded points only if their response exactly matches the predefined correct answer. This includes strict adherence to spelling, capitalization, and formatting.
+![Enter the questions and options](/img/helpscout/authored/understanding-fill-in-the-blank-questions-myb814ez.png)
 
-    For example, if the correct answer is **“Delhi”**, responses such as **“delhi”** or **“New Delhi”** will not be considered correct.
+Question: Enter your question in the **‘Question’** field.
 
-* **Partial Match** - When the _Partial Match_ option is selected, participants receive points if their response sufficiently matches the correct answer. This option requires you to define a **Match Threshold**, which represents the minimum percentage similarity required between the participant’s response and the correct answer.
+Add Translation: You can create the question in a different language. By default, the question is created in English. If you want to make the question in another language as well, add the language by clicking **"Add Translation"** at the top right corner of this section. It opens the following popup:
 
-    For example, if the correct answer is **“Delhi”** and the Match Threshold is set to **60%**, responses such as **“Delhi”** or **“New Delhi”** will be accepted as correct.
+![adding traslations](/img/helpscout/authored/understanding-fill-in-the-blank-questions-myb9kszt.png)
 
-You can check if variations of the answer provided will be valid or invalid with the check option against the item.
+Choose the language you want to add the translations to, and add the translations in the corresponding question text area.
 
-![Check if variations of the answer provided will be valid or invalid with the check option against the item.](/img/helpscout/editors/how-to-create-fill-in-the-blank-questions-4.png)
+Answers: Enter the appropriate answers for the question in the **‘Blank’** fields. Click **"Add blank"** to add more options.
 
-* **Ordered Partial Match** - When the Ordered Partial Match option is enabled for a fill-in-the-blank question, participants are awarded points only if their response matches the correct answer and preserves the correct word order. In addition, the response must meet the configured Match Threshold, which defines the minimum required percentage similarity. For example, if the correct answer is **United States of America** and the Match Threshold is set to **85%**, responses such as **“The United States”** or **“America”** will be considered correct. However, a response like **“United States America,”** which does not maintain the correct word order, will be marked as incorrect.
+How it is matched: You can select the Match Type as **‘Exact Match’**, **‘Partial Match’**, or **‘Ordered Partial Match’**.
 
-### 7. Set Points
+The Match Type option determines how the answer provided by the quiz taker is matched with the correct answer for the question. There are three different match types for a fill-in-the-blanks question:
 
-The total score for the question should be added here. Select the “Shuffle Last Option” checkbox to randomize the position of the last answer option in the question.
-![](/img/helpscout/authored/understanding-fill-in-the-blank-questions-mr0zcqcl.png)
+- **Exact Match** - When the **Exact Match** option is enabled for a fill-in-the-blanks question, participants are awarded points only if their response exactly matches the predefined correct answer. This includes strict adherence to spelling, capitalization, and formatting.
 
-### 8. Provide Feedback
+  For example, if the correct answer is **“Delhi”**, responses such as **“delhi”** or **“New Delhi”** are not considered correct.
 
-This section can be used to provide **additional information or clarification** related to the topic or concept covered in the question. The feedback will be available to learners **after they complete the quiz**.
+- **Partial Match** - When the **Partial Match** option is selected, participants receive points if their response sufficiently matches the correct answer. This option requires you to define a **Match Threshold**, which represents the minimum percentage similarity required between the participant’s response and the correct answer.
 
-**Correct answer feedback** will be shown to users who answer the question correctly, while **incorrect answer feedback** will be displayed to users who answer the question incorrectly.
+  For example, if the correct answer is **“Delhi”** and the Match Threshold is set to **60%**, responses such as **“Delhi”** or **“New Delhi”** are accepted as correct.
 
-![Provide additional information or clarification related to the topic or concept covered in the question.](/img/helpscout/editors/how-to-create-multiple-choice-questions-10.png)
+You can check whether variations of the answer are valid or invalid with the check option against the item.
 
-Kindly ignore the "Reviewer Notes" section for Fill in the Blanks questions, as it is not applicable to this question type.
+![partial scoring](/img/helpscout/authored/understanding-fill-in-the-blank-questions-mybh5p2w.png)
 
-### 9. Select Categories
+- **Ordered Partial Match** - When the **Ordered Partial Match** option is enabled for a fill-in-the-blanks question, participants are awarded points only if their response matches the correct answer and preserves the correct word order. In addition, the response must meet the configured Match Threshold, which defines the minimum required percentage similarity. For example, if the correct answer is **United States of America** and the Match Threshold is set to **85%**, responses such as **“The United States”** or **“America”** are considered correct. However, a response like **“United States America,”** which does not maintain the correct word order, is marked incorrect.
 
-In SmartWinnr, every question requires at least one category. Categories are pre-defined by your administrator. You can select one or more categories that best define a question.
+Click **"Next: Scoring"** to move to the next page or click “Scoring” from the options in the left-hand section.
 
-![Select one or more categories that best define a question.](/img/helpscout/editors/how-to-create-multiple-choice-questions-12.png)
+3. **Scoring**
+
+Points: Add the total score for the question here.
+
+Partial scoring:
+
+1. When On: Learners earn part of the points for each part they answer correctly.
+
+2. When Off: Learners earn the points only when the whole answer is correct.
+
+Accept answers in any order:
+
+1. When On: An answer counts wherever the learner types it, as long as every correct answer is there.
+
+2. When Off: Each answer must be typed in its own blank.
+
+Click **"Next:Feedback"** to move to the next section, or click “Feedback” from the options in the left-hand section.
+
+4. **Feedback**
+
+![Adding feedback](/img/helpscout/authored/understanding-fill-in-the-blank-questions-myb99ucm.png)
+
+**When the answer is correct** appears to users who answer the question correctly, while **When the answer is wrong** appears to users who answer the question incorrectly.
+
+Kindly ignore the **Reviewer Notes** section for Fill in the Blanks questions, as it is not applicable to this question type.
+
+Once you have filled in the required details of the question, click **'SAVE'** to save the question.
 
 ## Note on Copying Questions from Microsoft Word
 
-Microsoft Word adds certain hidden characters and markups to every document. If you directly copy text from a Word document, these hidden artifacts can create problems, especially on mobile devices. To avoid this issue, if you are copying any question from a Word document, please follow these steps:
+Microsoft Word adds certain hidden characters and markups to every document. If you directly copy text from a Word document, these hidden artifacts can create problems, especially on mobile devices. To avoid this issue, if you are copying any question from a Word document, follow these steps:
 
-1. Copy the text from the Word Document into Notepad. This removes all hidden markups.
+1. Copy the text from the Word document into Notepad. This removes all hidden markups.
 2. Then copy the text from Notepad into SmartWinnr → Question box.
 
 ## Question Content
 
-Questions can incorporate a variety of content elements, including plain text, videos, images, hyperlinks, and audio, to enhance clarity, engagement, and learning effectiveness. Following are different Content Options available for questions:
+Questions can include plain text, videos, images, hyperlinks, and audio to improve clarity, engagement, and learning effectiveness. The following are the different content options available for questions:
 
-* **Text** - If it's just a text question, then you can simply write it in the box.
+- **Text** - If it's just a text question, you can simply write it in the box.
 
-* **Videos** - You can pose a question through a video as well. Choose videos of products, product demonstrations, customer feedback, customer stories, and ask questions based on that. Click on the video icon. You can add your own videos to the question or videos from YouTube, Box, and Brainshark.
+- **Videos** - You can pose a question through a video as well. Choose videos of products, product demonstrations, customer feedback, or customer stories, and ask questions based on them. Click the video icon. You can add your own videos to the question or videos from YouTube, Box, and Brainshark.
 
-    [Learn how to add different videos to a question](/modules/quiz/features/how-to-add-a-video-to-a-question)
+  [Learn how to add different videos to a question](/modules/quiz/features/how-to-add-a-video-to-a-question)
 
-* **Images** - Images or pictures can be sent with a question by clicking on the image icon. Then click on the 'Choose File' button to select the required files from the computer.
+- **Images** - Images or pictures can be sent with a question by clicking the image icon. Then click **'Choose File'** to select the required files from the computer.
 
-    [Learn how to add an image to the question](/modules/quiz/features/how-to-add-an-image-to-the-question)
+  [Learn how to add an image to the question](/modules/quiz/features/how-to-add-an-image-to-the-question)
 
-* **Links** - You can also insert a link with the question by clicking on the links icon.
+- **Links** - You can also insert a link with the question by clicking the links icon.
 
-    [Learn how to embed a link into the question](/modules/quiz/features/how-to-embed-a-link-into-the-question)
+  [Learn how to embed a link into the question](/modules/quiz/features/how-to-embed-a-link-into-the-question)
 
-* **Audio** - You can also send an audio file with the question by clicking on the Audio icon.
+- **Audio** - You can also send an audio file with the question by clicking the Audio icon.
 
-    [Learn how to embed an audio file into the question](/modules/quiz/features/how-to-add-an-audio-file-to-a-question)
-
-## Change Language
-
-You can create the question different language. By default the question gets created in English. So, if you would like to create the question in any other language, change the language of the question by clicking on the **"Change Language"** button at the top right corner of this section. It will open the following popup:
-
-![Change the language of the question by clicking on the "Change Language" button.](/img/helpscout/editors/how-to-create-multiple-choice-questions-13.png)
-
-Choose the language to which you want to change and then click on the "Save" button.
-
-Once you have filled in the required details of the question, click on the **'Save New Question'** button to save the question.
+  [Learn how to embed an audio file into the question](/modules/quiz/features/how-to-add-an-audio-file-to-a-question)
 
 ## How do the participants see the question?
 
-This is an example of how the participants see the fill-in-the-blank question in the User View.
+This is an example of how participants see the fill in the blanks question in the User View.
 
-![](/img/helpscout/authored/understanding-fill-in-the-blank-questions-mr1jdo4x.png)
+![user view](/img/helpscout/authored/understanding-fill-in-the-blank-questions-mr1jdo4x.png)

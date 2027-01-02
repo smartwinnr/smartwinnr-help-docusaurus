@@ -5,7 +5,7 @@ description: "Learn how Adaptive Roleplay retains context across attempts, suppo
 slug: understanding-adaptive-roleplay
 sidebar_position: 349
 last_update:
-  date: 2026-10-15
+  date: 2026-12-16
   author: Manaswini V
 customProps:
   owner: jazz.k@smartwinnr.com
@@ -13,12 +13,7 @@ customProps:
 tags: ["adaptive-roleplay"]
 draft: false
 ---
-
-# Understanding Adaptive Roleplay
-
-## At a glance
-
-Adaptive Roleplay enables SmartWinnr's AI persona to retain context from a learner's previous coaching attempts within the same scenario. This allows subsequent conversations to continue from earlier discussions, recall commitments and unresolved topics, and provide feedback on the learner's performance and progress.
+> **At a glance** - Adaptive Roleplay enables SmartWinnr's AI persona to retain context from a learner's previous coaching attempts within the same scenario. This allows subsequent conversations to continue from earlier discussions, recall commitments and unresolved topics, and provide feedback on the learner's performance and progress.
 
 The feature uses previous attempt summaries to support conversational continuity and provides performance insights to help managers and learning teams understand learner progress.
 

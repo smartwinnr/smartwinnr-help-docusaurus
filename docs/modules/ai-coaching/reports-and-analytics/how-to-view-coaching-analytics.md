@@ -5,7 +5,7 @@ description: "Access detailed insights into coaching assignments and performance
 slug: viewing-coaching-analytics
 sidebar_position: 10
 last_update:
-  date: 2026-12-04
+  date: 2026-12-16
   author: Manaswini V
 customProps:
   roles: [editor, admin, orgadmin, lamadmin, superadmin]
@@ -43,7 +43,7 @@ Find and track the specific coaching scenario you want to analyze.
 ### 4. Open the Coaching Analytics dashboard
 
 Click the **Analytics** button to view detailed coaching analytics as shown below.
-![You can follow the below steps to check analytics button in SmartWinnr.](/img/helpscout/authored/how-to-view-coaching-analytics-mrw0dg5t.png)
+![You can follow the below steps to check analytics.](/img/helpscout/authored/how-to-view-coaching-analytics-mrw0dg5t.png)
 
 ### 5. Use filters for specific insights
 
@@ -105,18 +105,14 @@ You can use search and filter options to locate specific participants or review 
 
 ## AI Based Evaluation - Evaluation Criteria
 
-The AI-Based Evaluation section shows performance against predefined evaluation objectives, including:
+The AI-Based Evaluation section shows performance against evaluation objectives.
 ![You can follow the below steps to check AI Based Evaluation in SmartWinnr.](/img/helpscout/authored/how-to-view-coaching-analytics-mrw167qf.png)
-
-- Product Knowledge and Technical Understanding
-- Application and Recommendation Skills
-- Communication and Customer Engagement
 
 This helps identify competencies where participants excel and areas needing additional coaching.
 
 ## AI Evaluation – Performance by MetaTag Type
 
-This report compares AI evaluation scores across different organizational MetaTags, helping you analyze performance trends and identify targeted training needs.
+This compares AI evaluation scores across different organizational MetaTags, helping you analyze performance trends and identify targeted training needs.
 ![You can follow the below steps to check performace trends analytics in SmartWinnr.](/img/helpscout/authored/how-to-view-coaching-analytics-mrw179yo.png)
 
 ## Coach Evaluation – Competency Analytics
@@ -126,5 +122,5 @@ The Competency Analytics section displays ratings provided by coaches, helping y
 
 ## Coach Evaluation – Performance by Competency vs MetaTag
 
-This report compares competency ratings across organizational MetaTags, making it easy to identify strengths and coaching opportunities across different groups.
+This compares competency ratings across organizational MetaTags, making it easy to identify strengths and coaching opportunities across different groups.
 ![You can follow the below steps to check competency vs metatag analytics in SmartWinnr.](/img/helpscout/authored/how-to-view-coaching-analytics-mrw17ren.png)

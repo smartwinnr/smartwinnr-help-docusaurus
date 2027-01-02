@@ -1,138 +1,156 @@
 ---
 id: 5fd45c1523119734ee37ed79
-title: How to create 'Multiple-Choice Questions'.
+title: How to create 'Single answer Questions'.
 description: >-
   1. Navigate to EDITOR > LEARNING AND KNOWLEDGE > Questions and Quizzes >
   Question Bank. 2. Click on the 'Add New Question' button at the top right
   corner.
 slug: how-to-create-multiple-choice-questions
-sidebar_position: 40
+sidebar_position: 999
 last_update:
-  date: 2026-07-21
-  author: HelpScout Migration
-source:
-  helpscout_id: 5fd45c1523119734ee37ed79
-  helpscout_url: >-
-    https://help.smartwinnr.com/article/40-how-to-create-multiple-choice-question
+  date: 2027-01-02
+  author: Aswani TK
 customProps:
   roles: [editor, admin, orgadmin, lamadmin, superadmin]
 tags:
   - quiz
+draft: false
 ---
-#### SmartWinnr offers versatile learning assessment capabilities, including the ability to create multiple-choice question  that allow participants to select one or more correct answers from a set of options. This question format is widely used to evaluate knowledge accurately and efficiently within quizzes
+> **At a glance** - Create single answer questions in the Question Bank, add translations, set scoring, and attach feedback for learners and reviewers.
 
-##### Below are the steps to create a multiple-choice question
+SmartWinnr lets you create single answer questions in the Question Bank. Use this when you want to build quiz questions, add translations, set scoring, and attach feedback for learners and reviewers.
 
-1. Navigate to **EDITOR > LEARNING AND KNOWLEDGE > Questions and Quizzes > Question Bank.**
-2. Click on the **'Add New Question'** button at the _top right corner_.
+## When to use this
 
-    [![Click on the 'Add New Question' button at the top right corner.](/img/helpscout/editors/how-to-create-multiple-choice-questions-1.png)](https://s3.amazonaws.com/helpscout.net/docs/assets/5fcc5d22d580ce55a38b4a61/images/600bf9b6c64fe14d0e1fddfb/file-MmPYqbhBfU.png)
+Use single answer questions when you want to assess knowledge with a fixed set of answers.
 
-3. On the **Create New Question** screen, select **Multiple Choice** as the _Question Type_. Next, choose the appropriate **scoring method**-**Default**, **Partial**, or **Graded**.
-    * Use **Default Scoring** when the question has **only one correct answer**.
-    * Use **Partial Scoring** or **Graded Scoring** when the question has **multiple correct answers**.
-        * In **Partial Scoring**, the total score is **distributed equally** among all correct answer options.
-        * In **Graded Scoring**, you can **assign a specific percentage of the total score** to each correct answer option.
+- Create quiz questions with one correct answer.
+- Add translations for multilingual learners.
+- Set scoring rules for full or partial credit.
+- Add feedback for correct and incorrect responses.
+- Include text, video, image, link, or audio content with the question.
 
-![](/img/helpscout/authored/how-to-create-multiple-choice-questions-mru8kel0.png)
+## Before you start
 
-4. Enter Question Title if needed. Enter your question in the **‘Question’** field.
+If you plan to copy questions from Microsoft Word, first paste the text into Notepad.
 
-* ![Enter Question Title if needed. Enter your question in the ‘Question’ field.](/img/helpscout/editors/how-to-create-multiple-choice-questions-3.png)
+## Steps
 
-    _For the question,_ _you can have various elements like Simple Text, Videos, Images, Links, or Audio files._
+### 1. Navigate to the Question Bank
 
-5. Enter the answer options for the multiple-choice question and use the **Mark this as the correct answer option** checkbox to indicate the correct answer. Mark more than one option as correct answer option if you would like to create a multi select type question. You can also enhance the options by adding **rich content**, such as videos, images, or formatted text, using the **Select Rich Text** editor.
+Navigate to **EDITOR > LEARNING AND KNOWLEDGE > Questions and Quizzes > Question Bank**.
 
-* ![Enter the answer options for the multiple-choice question and use the checkbox to indicate the correct answer (mandatory). You can also enha](/img/helpscout/editors/how-to-create-multiple-choice-questions-4.png)
+### 2. Add a new question
 
-**Example of Multiple choice question:**
+Click the **'Add question'** button at the top right corner.
 
-1. Default Scoring
+![Adding a new question](/img/helpscout/authored/how-to-create-multiple-choice-questions-mye2zfie.png)
 
-![Default Scoring](/img/helpscout/editors/how-to-create-multiple-choice-questions-5.png)
+### 3. Select the question template
 
-2. Partial Scoring
+On the **'Add Question'** page, select **‘Single answer’** as the Question Template.
 
-![Partial Scoring](/img/helpscout/editors/how-to-create-multiple-choice-questions-6.png)
+![Single answer question template](/img/helpscout/authored/how-to-create-multiple-choice-questions-mycldums.png)
 
-3. Graded Scoring
+In the Question Template, you have four question steps to fill in.
 
-![Graded Scoring](/img/helpscout/editors/how-to-create-multiple-choice-questions-7.png)
+### 4. Fill in the basics
 
-![Graded Scoring](/img/helpscout/editors/how-to-create-multiple-choice-questions-8.png)
+Here you can fill in all the basic details, like Business Unit, Use as, Question tags, and Resource tags.
 
-6. Points
+![Basics](/img/helpscout/authored/how-to-create-multiple-choice-questions-myclor5c.png)
 
-The total score for the question should be added here.
+**Business Unit:** Editors in this business unit can find this question and add it to quizzes. It cannot be changed after the question is created.
 
-![The total score for the question should be added here.](/img/helpscout/editors/how-to-create-multiple-choice-questions-9.png)
+**Use as:** The question can be used as both a quiz question or a live poll question. A live poll question needs no correct answer. A quiz question needs at least one.
 
-Select the **“Shuffle Last Option”** checkbox to randomize the position of the last answer option in the question.
+**Question tags:** In SmartWinnr, every question requires at least one category and tag. Categories are predefined by your administrator. You can select one or more category-tag combinations that best define a question.
 
-## **Best Practices for Text Entry**
+**Resource tags:** Extra details your organization records for each question, used to find it in the Question Bank.
 
-When copying text from external sources such as Microsoft Word, avoid pasting directly into the question editor because hidden formatting characters may cause display issues, especially on mobile devices. To prevent this:
+Click **"Next: Question and answers"** to go to the next section, or click **"Question and answers"** from the options in the left-hand section.
 
-* First paste the text into a plain text editor (e.g., Notepad) to strip hidden formatting,
-* Then copy the sanitized text into the SmartWinnr question field.
+### 5. Add the question and answers
 
-**Feedback:**
+![Question and answers](/img/helpscout/authored/how-to-create-multiple-choice-questions-myclvj1f.png)
 
-This section can be used to provide **additional information or clarification** related to the topic or concept covered in the question. The feedback will be available to learners **after they complete the quiz**.
+Enter your question in the **‘Question’** field.
 
-**Correct answer feedback** will be shown to users who answer the question correctly, while **incorrect answer feedback** will be displayed to users who answer the question incorrectly.
+**Add Translation:** You can create the question in a different language. By default, the question is created in English. If you want to make the question in another language as well, add the language by clicking **"Add Translation"** at the top right corner of this section. It opens the following popup:
 
-![This section can be used to provide additional information or clarification related to the topic or concept covered in the question. The fee](/img/helpscout/editors/how-to-create-multiple-choice-questions-10.png)
+![adding traslations](/img/helpscout/authored/understanding-fill-in-the-blank-questions-myb9kszt.png)
 
-![](/img/helpscout/editors/how-to-create-multiple-choice-questions-11.png)
+Choose the language you want to add the translations to, and add the translations in the corresponding question text area.
 
-**Select** **Categories**
+**Option:** Enter the appropriate options for the question in the **‘options’** fields. Click **"Add option"** to add more options.
 
-Every question in SmartWinnr must be assigned at least one knowledge category, which helps classify and organize content for tracking and analytics. These categories are predefined by your SmartWinnr administrator. You may associate multiple relevant categories where appropriate.
+**Correct answer:** Select the radio button against the correct option.
 
-[![Every question in SmartWinnr must be assigned at least one knowledge category, which helps classify and organize content for tracking and an](/img/helpscout/editors/how-to-create-multiple-choice-questions-12.png)](https://s3.amazonaws.com/helpscout.net/docs/assets/5fcc5d22d580ce55a38b4a61/images/5fd1076480488e39007cbd3e/file-5dyt1GCt4G.png)
+**Shuffle the last option:** When on, and options are shuffled, the last option moves with the others. When off, the last option always stays last for options such as "All of the above."
 
-Once you have filled in the required details of the question, click on the 'Save New Question' button in order to save the question.
+Click **"Next: Scoring"** to move to the next page, or click **“Scoring”** from the options in the left-hand section.
 
-**Videos**
+### 6. Set the scoring
 
-You can also present questions using video-based content. Select videos related to products, product demonstrations, customer feedback, or customer success stories, and frame questions based on the video context.
+**Points:** Add the total score for the question here.
 
-To add a video, click the **Video** icon. You may upload your own video files or embed videos from supported platforms such as **YouTube, Box, and Brainshark**.
+**Partial scoring:**
 
-[Learn how to add different videos to a question](/modules/quiz/features/how-to-add-a-video-to-a-question)
+1. When on, learners earn part of the points for each part they answer correctly.
+2. When off, learners earn the points only when the whole answer is correct.
 
-**Images**
+**Score each answer:**
 
-Images or pictures can be sent with a question by clicking on the image icon. Then click on the 'Choose File' button to select the required files from the computer.
+1. When on: Each option carries its own score, from 0 to 100 percent of the points. When a user selects an option, the system awards the corresponding percentage of the total points for that question, even if the selected answer is not the fully correct answer.
 
-[Learn how to add an image to the question](/modules/quiz/features/how-to-add-an-image-to-the-question)
+![additing score percentage for each option](/img/helpscout/authored/how-to-create-multiple-choice-questions-mycnasd3.png)
 
-**Links**
+2. When off: Only the correct answer earns points.
 
-You can also insert a link with the question by clicking on the links icon.
+Click **"Next:Feedback"** to move to the next section, or click **“Feedback”** from the options in the left-hand section.
 
-[Learn how to embed a link into the question](/modules/quiz/features/how-to-embed-a-link-into-the-question)
+### 7. Add feedback
 
-**Audio**
+![Adding feedback](/img/helpscout/authored/understanding-fill-in-the-blank-questions-myb99ucm.png)
 
-You can also send an audio file with the question by clicking on the Audio icon.
+**When the answer is correct** appears to users who answer the question correctly, while **When the answer is wrong** appears to users who answer the question incorrectly.
 
-[Learn how to embed an audio file into the question](/modules/quiz/features/how-to-add-an-audio-file-to-a-question)
+**Notes for reviewers** appear when reviewers check or score answers. Learners also see them on the review page after they finish the quiz.
 
-You can change the language of the question by clicking on the "Change Language" button at the top right corner of this section. It will open the following popup:
+Once you have filled in the required details of the question, click **'SAVE'** to save the question.
 
-[![You can change the language of the question by clicking on the "Change Language" button at the top right corner of this section. It will ope](/img/helpscout/editors/how-to-create-multiple-choice-questions-13.png)](https://s3.amazonaws.com/helpscout.net/docs/assets/5fcc5d22d580ce55a38b4a61/images/5fd11e4380488e39007cbdec/file-dz3YYDlS0L.png)
+## Things to know
 
-Choose the language to which you want to change and then click on the " **Save**" button.
+### Note on copying questions from Microsoft Word
+
+Microsoft Word adds certain hidden characters and markups to every document. If you directly copy text from a Word document, these hidden artifacts can create problems, especially on mobile devices. To avoid this issue, if you are copying any question from a Word document, follow these steps:
+
+1. Copy the text from the Word document into Notepad. This removes all hidden markups.
+2. Then copy the text from Notepad into SmartWinnr → Question box.
+
+### Question content
+
+Questions can include plain text, videos, images, hyperlinks, and audio to improve clarity, engagement, and learning effectiveness. The following are the different content options available for questions:
+
+- **Text** - If it's just a text question, you can simply write it in the box.
+- **Videos** - You can pose a question through a video as well. Choose videos of products, product demonstrations, customer feedback, or customer stories, and ask questions based on them. Click the video icon. You can add your own videos to the question or videos from YouTube, Box, and Brainshark.
+
+  [Learn how to add different videos to a question](/modules/quiz/features/how-to-add-a-video-to-a-question)
+
+- **Images** - Images or pictures can be sent with a question by clicking the image icon. Then click **'Choose File'** to select the required files from the computer.
+
+  [Learn how to add an image to the question](/modules/quiz/features/how-to-add-an-image-to-the-question)
+
+- **Links** - You can also insert a link with the question by clicking the links icon.
+
+  [Learn how to embed a link into the question](/modules/quiz/features/how-to-embed-a-link-into-the-question)
+
+- **Audio** - You can also send an audio file with the question by clicking the Audio icon.
+
+  [Learn how to embed an audio file into the question](/modules/quiz/features/how-to-add-an-audio-file-to-a-question)
 
 ## How do the participants see the question?
 
-* This is an example of how the participants see the Multiple Choice question in the User View.
-* 1\. Question with Multiple answer options.
+This is an example of how participants see the single select question in the User View.
 
-How do the participants see the question?![](/img/helpscout/authored/how-to-create-multiple-choice-questions-mru98qj5.png)
-2. Question with single correct answer option.
-
-![](/img/helpscout/authored/how-to-create-multiple-choice-questions-mru9ba6x.png)
+![Single Select Question](/img/helpscout/authored/how-to-create-multiple-choice-questions-mycm75lk.png)

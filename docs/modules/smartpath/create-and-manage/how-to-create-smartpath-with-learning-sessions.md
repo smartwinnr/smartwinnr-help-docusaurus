@@ -7,8 +7,8 @@ description: >-
 slug: how-to-create-smartpath-with-learning-sessions
 sidebar_position: 248
 last_update:
-  date: 2026-07-18
-  author: Charan
+  date: 2027-01-02
+  author: Sruthi Suresh
 source:
   helpscout_id: 60b8befc4dda6972e0931f8a
   helpscout_url: >-
@@ -19,15 +19,16 @@ customProps:
 tags:
   - smartpath
   - admin
+draft: false
 ---
 
-> **At a glance** - Adding a module with a Learning Session works like adding any other module. The one difference: the session's date, instructor, and link/location are entered on the Batch Creation page.
+> **At a glance** - Add a Learning Session module to a SmartPath, then create batches with session, learner, and reminder details.
 
-Just as you add modules with quizzes, surveys, SmartFeeds, or video coaching to a SmartPath, you can add modules with **Learning Sessions** (virtual or classroom).
+Just as you add modules with quizzes, surveys, SmartFeeds, or video coaching to a SmartPath, you can add modules with **Learning Sessions**. These can be virtual or classroom sessions.
 
 ## Before you start
 
-Create the module with a Learning Session segment first - see [How to add Learning Sessions in a SmartPath Module](./how-to-add-learning-sessions-in-smartpath-module.md). For the general SmartPath creation flow, see [How to create a SmartPath](./how-to-create-a-smartpath.md).
+Create the module with a Learning Session segment first. See [How to add Learning Sessions in a SmartPath Module](https://help.smartwinnr.com/modules/smartpath/create-and-manage/how-to-add-learning-sessions-in-smartpath-module). For the general SmartPath creation flow, see [How to create a SmartPath](https://help.smartwinnr.com/modules/smartpath/create-and-manage/how-to-create-a-smartpath).
 
 ## Steps
 
@@ -35,72 +36,110 @@ Create the module with a Learning Session segment first - see [How to add Learni
 
 Go to **EDITOR > LEARNING AND KNOWLEDGE > SmartPaths > View All SmartPaths**. Select an existing SmartPath or create a new one.
 
-![Select the SmartPath or create a new SmartPath where you want to include the module with learning session.](/img/helpscout/editors/how-to-create-smartpath-with-learning-sessions-1.jpg)
+![dsdfg](/img/helpscout/authored/how-to-create-smartpath-with-learning-sessions-mycyrjrk.png)
 
 ### 2. Fill the SmartPath details
 
-Complete the SmartPath details and move to the modules step.
+Complete the SmartPath details and move to the Path step.
 
-![Fill the SmartPath details and move to step 2 where you add the modules to the SmartPath.](/img/helpscout/editors/how-to-create-smartpath-with-learning-sessions-2.jpg)
+![pathstep](/img/helpscout/authored/how-to-create-smartpath-with-learning-sessions-mycytabx.png)
 
 ### 3. Add the module containing the Learning Session
 
-Select the modules to attach - including the one with the Learning Session segment - and click **Add Selected** at the top right corner.
+Select the modules to attach, including the one with the Learning Session segment. You can create a new module or copy from the Module Library.
 
-![Here, select the modules that you want to attach to the new SmartPath, including the module where you have added the segment for the Learning session.](/img/helpscout/editors/how-to-create-smartpath-with-learning-sessions-3.jpg)
+![slectoradd](/img/helpscout/authored/how-to-create-smartpath-with-learning-sessions-mycyv8dg.png)
 
 The SmartPath is created with its module details:
 
-![This opens the following page where your SmartPath, along with its module details, is created.](/img/helpscout/editors/how-to-create-smartpath-with-learning-sessions-4.png)
+![moddeteyasij](/img/helpscout/authored/how-to-create-smartpath-with-learning-sessions-mycyyvdk.png)
+
+After saving, click **Batches**.
+
+![batc](/img/helpscout/authored/how-to-create-smartpath-with-learning-sessions-mycz0b46.png)
 
 ### 4. Open batches
 
-Click **View Batches** at the top right corner to create a training batch.
+Click **Create Batches** on the page to create a training batch.
 
-![Once your SmartPath is created with required modules, you can assign the SmartPath to Batches. Click on the View Batches button at the top right corner.](/img/helpscout/editors/how-to-create-smartpath-with-learning-sessions-5.jpg)
+![createbatch](/img/helpscout/authored/how-to-create-smartpath-with-learning-sessions-myczfwe0.png)
 
 ### 5. Create the batch
 
-Click **Create Batch** at the top right corner.
+You are redirected to a page where you can enter basic details such as **Batch Name**, **Start Date**, **End Date**, **Time**, **Due Date**, and **Time Zone**.
 
-![In the next step, Click on the Create Batch icon at the top right corner.](/img/helpscout/editors/how-to-create-smartpath-with-learning-sessions-6.jpg)
+![firstoverview](/img/helpscout/authored/how-to-create-smartpath-with-learning-sessions-myczhmyz.png)
 
-### 6. Fill batch and session details
+On the learners page, you can select learners for this batch. You can select users based on group and metadata as well. After selecting users, click **Next**.
 
-Enter the standard batch details:
+![leanerfilling](/img/helpscout/authored/how-to-create-smartpath-with-learning-sessions-mydx82u1.png)
 
-* **Batch Name**
-* **Duration of the batch** - start date/time and end date/time.
-* **Due date of the batch** - shown on the learner's calendar as the completion deadline.
+You are redirected to the Live Sessions page. Here, you can fill in the classroom session and virtual session details. In a classroom session, you can enter the start and end times, instructor name, location, and session details.
 
-Because the SmartPath includes a Learning Session, an extra section asks for the session details for this batch:
+![livepage](/img/helpscout/authored/how-to-create-smartpath-with-learning-sessions-mydxbq9g.png)
 
-![Whenever a learning session is added to the SmartPath, you will have an extra section where you will need to enter the details of the learning session.](/img/helpscout/editors/how-to-create-smartpath-with-learning-sessions-7.png)
+For a virtual session, you can fill in the start and end times, instructor name, session link, and session details.
 
-* **Start Date & Time:** When the session begins.
-* **End Date & Time:** When the session ends.
-* **Instructor:** Who conducts the session. If the instructor has a SmartWinnr account, start typing and select them; otherwise enter the name manually.
-* **Session Link:** Mandatory for **virtual sessions** - the meeting link (Zoom, Google Meet, Microsoft Teams, and similar).
-* **Session Location:** Mandatory for **classroom sessions** - the room or venue address.
-* **Session Details:** The topics covered, session objectives, and anything learners should know or prepare in advance.
+![virsession](/img/helpscout/authored/how-to-create-smartpath-with-learning-sessions-mydxxeow.png)
+
+For each live session, this SmartPath gets its own date, instructor, and venue in the batch. Times use the batch time zone. If you have many sessions to schedule, you can fill them in from a CSV file. The CSV also sets outside trainers, venue, seats, and cost. You can use the CSV to upload details.
+
+You can download the template, fill in the details, and upload it.
+
+![downloscsv](/img/helpscout/authored/how-to-create-smartpath-with-learning-sessions-mydxfdj9.png)
+
+* **Session Link:** Mandatory for **virtual sessions**. Use the meeting link for Zoom, Google Meet, Microsoft Teams, and similar tools.
+* **Session Location:** Mandatory for **classroom sessions**. Enter the room or venue address.
+* **Session Details:** Add the topics covered, session objectives, and anything learners should know or prepare in advance.
 
 Add **reminders** to nudge learners to complete their training and attend the session:
 
-![The editor can also add reminders for the users notifying them to complete their training and attend the learning session.](/img/helpscout/editors/how-to-create-smartpath-with-learning-sessions-8.png)
+![remin](/img/helpscout/authored/how-to-create-smartpath-with-learning-sessions-mydxzd90.png)
 
-### 7. Assign users
+You can add reminders based on the number of days before batch end or on a date and time.
 
-Select the users for the batch and click **Assign Users**.
+![reminder](/img/helpscout/authored/how-to-create-smartpath-with-learning-sessions-mydy0ao1.png)
 
-![The next step is to select the list of users for the batch. And after selecting the users, click on Assign Users below.](/img/helpscout/editors/how-to-create-smartpath-with-learning-sessions-9.jpg)
+You can choose who receives the reminder as well. Assign it to learners who have not completed the training, learners who have completed it, or everyone.
 
-The batch is created for the SmartPath:
+![whomneed tosent](/img/helpscout/authored/how-to-create-smartpath-with-learning-sessions-mydy2im3.png)
 
-![This will successfully create the batch for the SmartPath.](/img/helpscout/editors/how-to-create-smartpath-with-learning-sessions-10.png)
+You can also change the email subject and message as needed.
+
+Then move to the review and create page. You can see all details on a single page. After you verify everything, click **Create Batch**.
+
+![review](/img/helpscout/authored/how-to-create-smartpath-with-learning-sessions-mydy5bvo.png)
+
+The batch is created for the SmartPath.
+
+## Tips
+
+- Use the module copy option from the Module Library when you want to reuse an existing Learning Session setup.
+- Use the CSV upload when you need to schedule many live sessions at once.
+- Use reminders to keep learners on track before the batch ends.
+- Review the batch summary carefully before you click **Create Batch**.
+
+## Things to know
+
+:::note
+Each live session in the batch keeps its own date, instructor, and venue. Times follow the batch time zone.
+:::
+
+:::note
+You can use the CSV template to upload outside trainers, venue, seats, and cost along with session details.
+:::
+
+:::note
+**Session Link** is required for virtual sessions, and **Session Location** is required for classroom sessions.
+:::
+
+:::note
+After the session takes place, the instructor marks attendance. The Learning Session segment turns **Completed** for each learner only after attendance is recorded.
+:::
 
 ## After the session: attendance
 
 Once the session takes place, the instructor marks attendance. The Learning Session segment turns **Completed** for each learner only after attendance is recorded.
 
-* [How to mark attendance for users in Learning Sessions](../for-managers/how-to-mark-the-attendance-for-users-in-learning-sessions.md)
-* [How learners see the session details](../for-learners/how-to-take-the-smartpath-assigned-to-me-in-smartwinnr.md)
+* [How to mark attendance for users in Learning Sessions](https://help.smartwinnr.com/modules/smartpath/features/how-to-mark-the-attendance-for-users-in-learning-sessions/)
+* [How learners see the session details](https://help.smartwinnr.com/modules/smartpath/for-learners/how-to-join-a-learning-session/)

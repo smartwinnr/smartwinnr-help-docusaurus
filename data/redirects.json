@@ -559,7 +559,7 @@
     },
     {
       "from": "/administration/field-coaching-module/how-to-add-competencies-for-field-coaching",
-      "to": "/modules/field-coaching/create-and-manage/how-to-add-competencies-for-field-coaching"
+      "to": "/modules/field-coaching/settings-and-permissions/how-to-add-competencies-for-field-coaching"
     },
     {
       "from": "/administration/field-coaching-module/how-to-create-field-coaching-template",
@@ -1063,7 +1063,7 @@
     },
     {
       "from": "/modules/field-coaching/how-to-add-competencies-for-field-coaching",
-      "to": "/modules/field-coaching/create-and-manage/how-to-add-competencies-for-field-coaching"
+      "to": "/modules/field-coaching/settings-and-permissions/how-to-add-competencies-for-field-coaching"
     },
     {
       "from": "/modules/field-coaching/how-to-create-field-coaching-template",
@@ -1987,7 +1987,7 @@
     },
     {
       "from": "/modules/field-coaching/features/how-to-add-competencies-for-field-coaching",
-      "to": "/modules/field-coaching/create-and-manage/how-to-add-competencies-for-field-coaching"
+      "to": "/modules/field-coaching/settings-and-permissions/how-to-add-competencies-for-field-coaching"
     },
     {
       "from": "/modules/video-coaching/for-learners/what-are-coaching-deep-links",
@@ -2104,6 +2104,18 @@
     {
       "from": "/modules/competition/features/how-to-read-competition-leaderboard-data",
       "to": "/modules/competition/reports-and-analytics/how-to-read-competition-leaderboard-data"
+    },
+    {
+      "from": "/modules/smartpath/reports-and-analytics/how-can-i-track-improvement-in-smartpath-progress",
+      "to": "/modules/smartpath"
+    },
+    {
+      "from": "/modules/field-coaching/create-and-manage/how-to-add-competencies-for-field-coaching",
+      "to": "/modules/field-coaching/settings-and-permissions/how-to-add-competencies-for-field-coaching"
+    },
+    {
+      "from": "/modules/quiz/faqs-and-troubleshooting/understanding-automatic-reassignment-in-quizzes",
+      "to": "/modules/quiz/assign-and-schedule/understanding-automatic-reassignment-in-quizzes"
     },
     {
       "from": "/modules/field-coaching/create-and-manage/how-to-assign-users-to-field-coaching",
