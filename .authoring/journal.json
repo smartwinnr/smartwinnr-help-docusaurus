@@ -704,6 +704,12 @@
       "ts": 1798889797786,
       "seq": 5,
       "author": "aswani.tk@smartwinnr.com"
+    },
+    "static/img/helpscout/authored/how-to-create-a-quiz-myecpgb2.png": {
+      "action": "upsert",
+      "ts": 1798890078927,
+      "seq": 1,
+      "author": "aswani.tk@smartwinnr.com"
     }
   }
 }
