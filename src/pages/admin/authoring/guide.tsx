@@ -151,7 +151,7 @@ function GuidePage(): ReactNode {
         <h2>If you see a warning banner</h2>
         <ul>
           <li><strong>Backup is failing</strong> — your work is not safely stored yet. Keep your tab open, copy long text out, and tell an admin (usually a connection that needs renewing).</li>
-          <li><strong>The last update was blocked</strong> — something in the batch would break the live site. The banner lists the exact problems; fix the named articles and press <strong>Deploy now</strong> again. Nothing was published, and nothing was lost.</li>
+          <li><strong>Your updates have not been published yet</strong> — publishing would have broken old links or a site-wide settings file, so the whole update was held back. Nothing was lost and it is not caused by your article. Open <strong>Details for the admin</strong> in the banner, press <strong>Copy details</strong>, send it to your help-site admin, and press <strong>Deploy now</strong> once they confirm the fix.</li>
           <li><strong>Heads up — changed in two places at once</strong> — after a server restart, an article had been edited in two places. The version saved through this tool was kept; review the listed articles to confirm they look right.</li>
           <li><strong>Deploy now is unavailable</strong> — an update ran within the last hour. Wait for the shown time and retry; your queue is safe meanwhile.</li>
           <li><strong>"Someone else changed this article"</strong> on Save — another editor saved a newer version while you were editing. Review their version from the queue before deciding; saving again overwrites it with yours.</li>

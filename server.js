@@ -38,6 +38,7 @@ const {
 } = require('./lib/release-merge');
 const { isEmailApproved, listApprovedEmails, addApprovedEmail, removeApprovedEmail } = require('./lib/email-allowlist');
 const { mergeModuleOverviews } = require('./lib/module-overviews-merge');
+const { mergeRedirects } = require('./lib/redirects-merge');
 
 const PRIVACY_NOTICE_VERSION = '1.0';
 
@@ -4706,7 +4707,7 @@ async function fireDeploy() {
           return {
             ok: false,
             reason: 'validation-failed',
-            message: `${e.message} - fix it, then deploy again. Nothing was committed.`,
+            message: `The module list (static/module-overviews.json) is damaged and needs an admin to repair it: ${e.message}. Nothing was published, and nothing was lost.`,
             errors: lastValidationError.errors,
           };
         }
@@ -4873,21 +4874,25 @@ async function fireDeploy() {
       const queuedRedirects = files.find((f) => f.rel.replace(/\\/g, '/') === 'data/redirects.json' && !heldRels.has(f.rel));
       // A non-404 fetch error throws → the outer catch aborts with the
       // queue intact, same policy as repoHasFile.
-      const redirectsRaw = queuedRedirects ? queuedRedirects.content : await ghFetchFile('data/redirects.json');
+      const branchRedirectsRaw = await ghFetchFile('data/redirects.json');
+      let redirectsRaw = queuedRedirects ? queuedRedirects.content : branchRedirectsRaw;
+      const abortBadRedirectsJson = () => {
+        deployInFlight = false;
+        lastValidationError = { ts: Date.now(), errors: [{ check: 'redirects-json', message: 'data/redirects.json is not valid JSON' }] };
+        persistDeployState();
+        return {
+          ok: false,
+          reason: 'validation-failed',
+          message: 'The list of old-link redirects (data/redirects.json) is damaged and needs an admin to repair it. Nothing was published, and nothing was lost.',
+          errors: lastValidationError.errors,
+        };
+      };
       let redirectDoc = null;
       if (redirectsRaw) {
         try {
           redirectDoc = JSON.parse(redirectsRaw);
         } catch {
-          deployInFlight = false;
-          lastValidationError = { ts: Date.now(), errors: [{ check: 'redirects-json', message: 'data/redirects.json is not valid JSON' }] };
-          persistDeployState();
-          return {
-            ok: false,
-            reason: 'validation-failed',
-            message: 'data/redirects.json is not valid JSON - fix it, then deploy again. Nothing was committed.',
-            errors: lastValidationError.errors,
-          };
+          return abortBadRedirectsJson();
         }
       }
       if (redirectDoc) {
@@ -4912,6 +4917,50 @@ async function fireDeploy() {
           draftRoutes.delete(vacated);
         }
         const nonDocRoutes = buildNonDocRouteSet();
+        // Articles live on the publish branch but absent from this disk
+        // (see the note above the badTargets re-check). Fetched at most once.
+        let liveRoutesMemo = null;
+        const liveRoutes = async () => (liveRoutesMemo ||= await publishBranchOnlyRoutes(docEntries, deletes));
+
+        // The queued redirects.json is this server's working copy, edited
+        // for as long as the batch has been open. Moves pushed straight to
+        // the repo in that time are missing from it, so shipping it would
+        // revert them and leave entries aimed at the vacated routes - every
+        // deploy then aborts below and no author can fix it from the tool.
+        // Reconcile with the branch's copy first; see lib/redirects-merge.js.
+        if (queuedRedirects && branchRedirectsRaw !== null && branchRedirectsRaw !== redirectsRaw) {
+          const live = await liveRoutes();
+          const norm = (t) => normRoute(String(t).split(/[?#]/)[0]);
+          let merged;
+          try {
+            merged = mergeRedirects(redirectsRaw, branchRedirectsRaw, {
+              targetExists: (to) => {
+                if (!to.startsWith('/')) return true; // external URL - plugin skips
+                const n = norm(to);
+                return validRoutes.has(n) || draftRoutes.has(n) || nonDocRoutes.has(n) || live.has(n);
+              },
+              isLiveArticle: (from) => validRoutes.has(norm(from)) || live.has(norm(from)),
+            });
+          } catch {
+            return abortBadRedirectsJson();
+          }
+          if (merged.changed) {
+            console.warn(
+              `[deploy] redirects.json on disk is stale vs ${GIT_PUBLISH_BRANCH} - ` +
+              `took branch target for ${merged.tookBranch.length}, added ${merged.added.length} from branch, ` +
+              `followed ${merged.followed.length}, soft-landed [${merged.softLanded.join(', ')}], ` +
+              `dropped [${merged.dropped.join(', ')}]`,
+            );
+            redirectsRaw = merged.content;
+            redirectDoc = JSON.parse(merged.content);
+            queuedRedirects.content = merged.content;
+            // Heal the working copy too, so later moves in this batch (and a
+            // retry after an unrelated abort) start from the reconciled state.
+            fsSync.writeFileSync(REDIRECTS_PATH, merged.content, 'utf8');
+            journalRecordUpsert('data/redirects.json');
+          }
+        }
+
         const badTargets = [];
         for (const r of (redirectDoc.redirects || [])) {
           if (!r || typeof r.to !== 'string' || typeof r.from !== 'string') continue;
@@ -4928,9 +4977,9 @@ async function fireDeploy() {
         // and main keeps serving it after this commit. Only when something
         // looks dangling, count those still-live routes before aborting.
         if (badTargets.length > 0) {
-          const liveRoutes = await publishBranchOnlyRoutes(docEntries, deletes);
+          const live = await liveRoutes();
           for (let i = badTargets.length - 1; i >= 0; i--) {
-            if (liveRoutes.has(normRoute(badTargets[i].to.split(/[?#]/)[0]))) badTargets.splice(i, 1);
+            if (live.has(normRoute(badTargets[i].to.split(/[?#]/)[0]))) badTargets.splice(i, 1);
           }
         }
         if (badTargets.length > 0) {
@@ -4939,7 +4988,9 @@ async function fireDeploy() {
             ts: Date.now(),
             errors: badTargets.map((b) => ({
               check: 'redirect-target',
-              message: `Redirect ${b.from} → ${b.to} targets a route that won't exist after this deploy`,
+              from: b.from,
+              to: b.to,
+              message: `The old link ${b.from} forwards readers to ${b.to}, but no published article will be at that address after this update`,
             })),
           };
           persistDeployState();
@@ -4947,7 +4998,7 @@ async function fireDeploy() {
           return {
             ok: false,
             reason: 'validation-failed',
-            message: `${badTargets.length} redirect(s) in data/redirects.json would point at routes that won't exist after this deploy. Fix or remove them, then deploy again. Nothing was committed.`,
+            message: `${badTargets.length} old link(s) would stop working after this update, so it was not published. This needs an admin - see the details on the Drafts page. Nothing was published, and nothing was lost.`,
             errors: lastValidationError.errors,
             held: [...heldRels].map((rel) => ({ path: rel, missingImages: perFile.get(rel).missingImages, errors: perFile.get(rel).errors })),
           };

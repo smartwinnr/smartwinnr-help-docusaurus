@@ -71,7 +71,7 @@ type DeployState = {
   debounceMs: number;
   gitPushEnabled: boolean;
   configOk: boolean;
-  lastValidationError?: {ts: number; errors: Array<{check: string; message: string}>} | null;
+  lastValidationError?: {ts: number; errors: Array<{check: string; message: string; from?: string; to?: string}>} | null;
   /** Articles the last deploy refused to ship. They stay queued until fixed;
    *  without this the batch looked like a clean success and the article
    *  silently never went live. */
@@ -420,18 +420,7 @@ function DraftsTab({notify}: {notify: Notify}): ReactNode {
       })()}
 
       {deployState?.lastValidationError && (
-        <div className={styles.warn} role="alert">
-          <strong>⚠ The last update was blocked</strong> - it would have broken the live site:
-          <ul>
-            {deployState.lastValidationError.errors.slice(0, 5).map((e, i) => (
-              <li key={i}>{e.message}</li>
-            ))}
-            {deployState.lastValidationError.errors.length > 5 && (
-              <li>…and {deployState.lastValidationError.errors.length - 5} more</li>
-            )}
-          </ul>
-          Fix the issue(s), then press Deploy now again. Nothing was published, and nothing was lost.
-        </div>
+        <BlockedUpdateBanner errors={deployState.lastValidationError.errors} />
       )}
 
       {/*
@@ -999,6 +988,66 @@ function QueuePage(): ReactNode {
       {tab === 'drafts' ? <DraftsTab notify={notify} /> : <PublishedTab notify={notify} />}
 
       {notify.host}
+    </div>
+  );
+}
+
+type BlockedError = {check: string; message: string; from?: string; to?: string};
+
+/** Why the last update was refused, in words an author can act on.
+ *
+ *  Every check that can block a whole update (as opposed to holding back one
+ *  article, which the list below this banner covers) is about a site-wide
+ *  file authors cannot open from this tool. So the banner leads with what
+ *  that means for them - their work is safe, the problem is not in their
+ *  article, and who to tell - and keeps the addresses an admin needs behind
+ *  a disclosure instead of printing raw routes at people who cannot use them. */
+function BlockedUpdateBanner({errors}: {errors: BlockedError[]}): ReactNode {
+  const links = errors.filter((e) => e.check === 'redirect-target');
+  const other = errors.filter((e) => e.check !== 'redirect-target');
+  const details = [
+    ...links.map((e) => (e.from && e.to ? `${e.from}  ->  ${e.to}` : e.message)),
+    ...other.map((e) => e.message),
+  ].join('\n');
+  return (
+    <div className={styles.warn} role="alert">
+      <p style={{margin: 0}}>
+        <strong>⚠ Your updates have not been published yet.</strong> Nothing was lost - everything in the queue
+        above is saved and will go live once this is sorted out.
+      </p>
+      {links.length > 0 && (
+        <p style={{margin: '0.5em 0 0'}}>
+          <strong>What happened:</strong> {links.length === 1 ? 'An old link' : `${links.length} old links`} to
+          {links.length === 1 ? ' an article that was moved or renamed' : ' articles that were moved or renamed'} would
+          have stopped working, so the whole update was held back to protect readers.
+        </p>
+      )}
+      {other.length > 0 && (
+        <p style={{margin: '0.5em 0 0'}}>
+          <strong>What happened:</strong> A site-wide settings file is damaged, so the update was held back.
+        </p>
+      )}
+      <p style={{margin: '0.5em 0 0'}}>
+        <strong>What to do:</strong> This is not caused by your article and you do not need to change anything.
+        Send the details below to your help-site admin. Once they confirm the fix, press <strong>Deploy now</strong>.
+      </p>
+      <details style={{marginTop: '0.5em'}}>
+        <summary>Details for the admin ({errors.length})</summary>
+        {links.length > 0 && (
+          <p style={{margin: '0.5em 0 0'}}>
+            Each line is an old address and the address it forwards to. The second address has no published
+            article, usually because the article was moved, renamed or deleted outside this tool.
+            Fix the forwarding list (<code>data/redirects.json</code>) or restore the article.
+          </p>
+        )}
+        <pre style={{whiteSpace: 'pre-wrap', wordBreak: 'break-all', margin: '0.5em 0', fontSize: 'inherit'}}>{details}</pre>
+        <button
+          type="button"
+          className={styles.btnGhost}
+          onClick={() => { void navigator.clipboard?.writeText(details); }}>
+          Copy details
+        </button>
+      </details>
     </div>
   );
 }
