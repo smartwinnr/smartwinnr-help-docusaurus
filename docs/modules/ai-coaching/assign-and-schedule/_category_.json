@@ -1,17 +1,15 @@
 {
   "label": "Assign & Schedule",
-  "position": 11,
+  "position": 4,
   "collapsible": true,
   "collapsed": true,
   "link": {
     "type": "generated-index",
     "title": "Assign & Schedule",
-    "slug": "/modules/ai-coaching/assign-schedule"
+    "slug": "/modules/ai-coaching/assign-and-schedule"
   },
   "customProps": {
     "roles": [
-      "user",
-      "manager",
       "editor",
       "admin",
       "orgadmin",
